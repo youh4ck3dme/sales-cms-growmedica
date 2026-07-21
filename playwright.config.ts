@@ -4,7 +4,6 @@ const testEnv = {
   AUTH_SECRET: 'test-auth-secret-32chars-minimum!!',
   ADMIN_EMAILS: 'admin@growmedica.test',
   ADMIN_PASSWORD: 'test-password-123456',
-  COMMERCE_PROVIDER: 'shopify',
   NEXT_PUBLIC_SITE_URL: 'http://localhost:3000',
 }
 

@@ -1,11 +1,11 @@
 # GrowMedica Sales CMS
 
-Admin dashboard for GrowMedica — replaces **growmedica-nexus** behind the storefront iframe at `/dashboard`.
+Admin dashboard for GrowMedica — WooCommerce + WordPress + Mistral. Replaces growmedica-nexus behind storefront `/dashboard`.
 
 ## Stack
 
-- Next.js 15 App Router + Auth.js (credentials + `ADMIN_EMAILS`)
-- Commerce BFF: Shopify Admin (default) or WooCommerce via `COMMERCE_PROVIDER`
+- Next.js 15 App Router + Auth.js (`ADMIN_EMAILS`)
+- Commerce BFF: **WooCommerce only**
 - WordPress REST + Mistral AI (server-only secrets)
 - Playwright e2e + GitHub Actions CI + Docker standalone
 
@@ -14,7 +14,7 @@ Admin dashboard for GrowMedica — replaces **growmedica-nexus** behind the stor
 ```bash
 npm install
 cp .env.example .env.local
-# fill AUTH_SECRET, ADMIN_EMAILS, ADMIN_PASSWORD, SHOPIFY_* (or WOO_*)
+# fill AUTH_SECRET, ADMIN_EMAILS, ADMIN_PASSWORD, WOO_*, WORDPRESS_*
 npm run dev
 ```
 
@@ -32,13 +32,8 @@ Open http://localhost:3000/login
 
 ## Env
 
-See [`.env.example`](./.env.example). Never put Woo/WP/Shopify secrets in the browser — `/integrations` is status-only.
+See [`.env.example`](./.env.example). Never put Woo/WP secrets in the browser — `/integrations` is status-only.
 
 ## Deploy
 
 See [`docs/DEPLOY.md`](./docs/DEPLOY.md). Live: https://sales-crm-design-h4ck3d.vercel.app → neskôr `dashboard.growmedica.sk`.
-
-## Commerce providers
-
-- `COMMERCE_PROVIDER=shopify` (default dual-run while storefront is Shopify)
-- `COMMERCE_PROVIDER=woo` after WordPress/Woo cutover

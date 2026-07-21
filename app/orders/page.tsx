@@ -113,7 +113,7 @@ export default function Orders() {
       <div className="flex-1 p-6 space-y-6">
         <div>
           <h1 className="text-3xl font-bold tracking-tight">{t('orders.title')}</h1>
-          <p className="text-muted-foreground">Objednávky z commerce API (Shopify / Woo)</p>
+          <p className="text-muted-foreground">Objednávky z WooCommerce</p>
         </div>
 
         {error && (

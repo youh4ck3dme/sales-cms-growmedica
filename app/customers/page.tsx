@@ -39,7 +39,7 @@ export default function Customers() {
       <div className="flex-1 p-6 space-y-6">
         <div>
           <h1 className="text-3xl font-bold tracking-tight">{t('customers.title')}</h1>
-          <p className="text-muted-foreground">Zákazníci z commerce API</p>
+          <p className="text-muted-foreground">Zákazníci z WooCommerce</p>
         </div>
 
         {error && (

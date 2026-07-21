@@ -1,9 +1,9 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { requireSession } from '@/lib/auth-guard'
-import { getCommerceProvider, isWooConfigured } from '@/lib/env'
+import { isWooConfigured } from '@/lib/env'
 import { rateLimit } from '@/lib/rate-limit'
 
-/** Legacy Woo BFF — credentials from env only. Prefer /api/commerce/* */
+/** WooCommerce BFF — credentials from env only. Prefer /api/commerce/* for UI. */
 export async function POST(request: NextRequest) {
   const { session, error } = await requireSession()
   if (error) return error
@@ -46,7 +46,7 @@ export async function POST(request: NextRequest) {
     }
 
     const result = await res.json()
-    return NextResponse.json({ result, provider: getCommerceProvider() })
+    return NextResponse.json({ result, provider: 'woo' })
   } catch (err) {
     console.error('WooCommerce API error:', err)
     return NextResponse.json({ error: 'Internal server error' }, { status: 500 })

@@ -10,7 +10,6 @@ import { clientApi } from '@/lib/client-api'
 type Health = {
   auth: boolean
   commerce: { provider: string; configured: boolean; reachable: boolean }
-  shopify: boolean
   woo: boolean
   wp: { configured: boolean; reachable: boolean }
   mistral: boolean
@@ -61,18 +60,15 @@ export default function Integrations() {
             <Card>
               <CardHeader>
                 <CardTitle className="flex items-center gap-2">
-                  Commerce ({health?.commerce.provider})
+                  WooCommerce
                   <Status
                     ok={Boolean(health?.commerce.reachable)}
                     label={health?.commerce.reachable ? 'OK' : 'Nedostupné'}
                   />
                 </CardTitle>
-                <CardDescription>
-                  COMMERCE_PROVIDER={health?.commerce.provider}. Shopify: SHOPIFY_* · Woo: WOO_*
-                </CardDescription>
+                <CardDescription>WOO_STORE_URL + WOO_CONSUMER_KEY + WOO_CONSUMER_SECRET</CardDescription>
               </CardHeader>
-              <CardContent className="flex gap-2">
-                <Status ok={Boolean(health?.shopify)} label="Shopify configured" />
+              <CardContent>
                 <Status ok={Boolean(health?.woo)} label="Woo configured" />
               </CardContent>
             </Card>

@@ -6,10 +6,6 @@ const envSchema = z.object({
   ADMIN_PASSWORD: z.string().optional(),
   NEXT_PUBLIC_SITE_URL: z.string().url().optional(),
   ALLOWED_FRAME_ANCESTORS: z.string().optional(),
-  COMMERCE_PROVIDER: z.enum(['shopify', 'woo']).default('shopify'),
-  SHOPIFY_STORE_DOMAIN: z.string().optional(),
-  SHOPIFY_ADMIN_ACCESS_TOKEN: z.string().optional(),
-  SHOPIFY_API_VERSION: z.string().default('2025-01'),
   WOO_STORE_URL: z.string().optional(),
   WOO_CONSUMER_KEY: z.string().optional(),
   WOO_CONSUMER_SECRET: z.string().optional(),
@@ -26,10 +22,7 @@ export function getEnv(): AppEnv {
   const parsed = envSchema.safeParse(process.env)
   if (!parsed.success) {
     console.warn('Env validation warnings:', parsed.error.flatten().fieldErrors)
-    return envSchema.parse({
-      ...process.env,
-      COMMERCE_PROVIDER: process.env.COMMERCE_PROVIDER || 'shopify',
-    })
+    return envSchema.parse(process.env)
   }
   return parsed.data
 }
@@ -46,13 +39,6 @@ export function isAdminEmail(email: string | null | undefined): boolean {
   const allowed = getAdminEmails()
   if (allowed.length === 0) return false
   return allowed.includes(email.trim().toLowerCase())
-}
-
-export function isShopifyConfigured(): boolean {
-  return Boolean(
-    process.env.SHOPIFY_STORE_DOMAIN?.endsWith('.myshopify.com') &&
-      process.env.SHOPIFY_ADMIN_ACCESS_TOKEN,
-  )
 }
 
 export function isWooConfigured(): boolean {
@@ -73,8 +59,4 @@ export function isWordPressConfigured(): boolean {
 
 export function isMistralConfigured(): boolean {
   return Boolean(process.env.MISTRAL_API_KEY)
-}
-
-export function getCommerceProvider(): 'shopify' | 'woo' {
-  return process.env.COMMERCE_PROVIDER === 'woo' ? 'woo' : 'shopify'
 }

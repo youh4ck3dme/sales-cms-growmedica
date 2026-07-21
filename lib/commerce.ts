@@ -1,13 +1,62 @@
-import {
-  ShopifyAdminConnector,
-  type CommerceCustomer,
-  type CommerceOrder,
-  type CommerceProduct,
-} from '@/lib/api-connectors/shopify-admin'
-import { WooCommerceConnector } from '@/lib/api-connectors/woocommerce'
-import { getCommerceProvider, isShopifyConfigured, isWooConfigured } from '@/lib/env'
+/**
+ * Shared commerce types + WooCommerce-backed operations (server-side only).
+ */
 
-export type { CommerceCustomer, CommerceOrder, CommerceProduct }
+import { WooCommerceConnector } from '@/lib/api-connectors/woocommerce'
+import { isWooConfigured } from '@/lib/env'
+
+export type CommerceOrder = {
+  id: string | number
+  order_number?: string | number
+  name?: string
+  status: string
+  financial_status?: string
+  fulfillment_status?: string | null
+  date_created: string
+  total: string
+  currency?: string
+  billing?: {
+    first_name: string
+    last_name: string
+    email?: string
+  }
+  line_items?: Array<{
+    id: string | number
+    name: string
+    quantity: number
+    total: string
+  }>
+  raw?: unknown
+}
+
+export type CommerceCustomer = {
+  id: string | number
+  first_name: string
+  last_name: string
+  email: string
+  phone: string
+  billing?: { city: string; country: string }
+  date_created: string
+  orders_count?: number
+  total_spent?: string
+}
+
+export type CommerceProduct = {
+  id: string | number
+  title: string
+  status: string
+  vendor?: string
+  product_type?: string
+  variants?: Array<{
+    id: string | number
+    title: string
+    price: string
+    sku?: string
+    inventory_quantity?: number
+  }>
+  image?: string | null
+  updated_at?: string
+}
 
 function wooFromEnv() {
   const storeUrl = process.env.WOO_STORE_URL
@@ -95,17 +144,10 @@ async function updateWooProduct(id: number, data: Record<string, any>) {
 }
 
 export function isCommerceConfigured(): boolean {
-  const provider = getCommerceProvider()
-  return provider === 'shopify' ? isShopifyConfigured() : isWooConfigured()
+  return isWooConfigured()
 }
 
 export async function listOrders(params?: Record<string, string | number>): Promise<CommerceOrder[]> {
-  const provider = getCommerceProvider()
-  if (provider === 'shopify') {
-    const shopify = new ShopifyAdminConnector()
-    if (!shopify.isConfigured()) throw new Error('Shopify Admin not configured')
-    return shopify.getOrders(params)
-  }
   const woo = wooFromEnv()
   if (!woo) throw new Error('WooCommerce not configured')
   const data = await woo.getOrders(params as Record<string, any>)
@@ -113,10 +155,6 @@ export async function listOrders(params?: Record<string, string | number>): Prom
 }
 
 export async function getOrder(id: string | number): Promise<CommerceOrder> {
-  const provider = getCommerceProvider()
-  if (provider === 'shopify') {
-    return new ShopifyAdminConnector().getOrder(id)
-  }
   const woo = wooFromEnv()
   if (!woo) throw new Error('WooCommerce not configured')
   return mapWooOrder(await woo.getOrder(Number(id)))
@@ -126,10 +164,6 @@ export async function updateOrderStatus(
   id: string | number,
   status: string,
 ): Promise<CommerceOrder> {
-  const provider = getCommerceProvider()
-  if (provider === 'shopify') {
-    return new ShopifyAdminConnector().updateOrder(id, { note: `Status update: ${status}` })
-  }
   const woo = wooFromEnv()
   if (!woo) throw new Error('WooCommerce not configured')
   return mapWooOrder(await woo.updateOrder(Number(id), { status }))
@@ -138,12 +172,6 @@ export async function updateOrderStatus(
 export async function listCustomers(
   params?: Record<string, string | number>,
 ): Promise<CommerceCustomer[]> {
-  const provider = getCommerceProvider()
-  if (provider === 'shopify') {
-    const shopify = new ShopifyAdminConnector()
-    if (!shopify.isConfigured()) throw new Error('Shopify Admin not configured')
-    return shopify.getCustomers(params)
-  }
   const woo = wooFromEnv()
   if (!woo) throw new Error('WooCommerce not configured')
   const data = await woo.getCustomers(params as Record<string, any>)
@@ -153,12 +181,6 @@ export async function listCustomers(
 export async function listProducts(
   params?: Record<string, string | number>,
 ): Promise<CommerceProduct[]> {
-  const provider = getCommerceProvider()
-  if (provider === 'shopify') {
-    const shopify = new ShopifyAdminConnector()
-    if (!shopify.isConfigured()) throw new Error('Shopify Admin not configured')
-    return shopify.getProducts(params)
-  }
   const woo = wooFromEnv()
   if (!woo) throw new Error('WooCommerce not configured')
   const data = await woo.getProducts(params as Record<string, any>)
@@ -169,19 +191,6 @@ export async function updateProduct(
   id: string | number,
   payload: { status?: string; price?: string },
 ): Promise<CommerceProduct> {
-  const provider = getCommerceProvider()
-  if (provider === 'shopify') {
-    const shopify = new ShopifyAdminConnector()
-    const current = await shopify.getProduct(id)
-    const variantId = current.variants?.[0]?.id
-    return shopify.updateProduct(id, {
-      status: payload.status,
-      variants:
-        payload.price && variantId
-          ? [{ id: Number(variantId), price: payload.price }]
-          : undefined,
-    })
-  }
   const body: Record<string, any> = {}
   if (payload.status) body.status = payload.status
   if (payload.price) body.regular_price = payload.price
@@ -189,10 +198,6 @@ export async function updateProduct(
 }
 
 export async function testCommerceConnection(): Promise<boolean> {
-  const provider = getCommerceProvider()
-  if (provider === 'shopify') {
-    return new ShopifyAdminConnector().testConnection()
-  }
   const woo = wooFromEnv()
   if (!woo) return false
   return woo.testConnection()

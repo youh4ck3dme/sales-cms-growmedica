@@ -67,7 +67,7 @@ export default function Dashboard() {
             <CardContent className="flex items-center gap-2 pt-6">
               <AlertCircle className="h-5 w-5 text-amber-700" />
               <p className="text-sm text-amber-800">
-                {error} — skontrolujte Shopify/Woo env a /integrations.
+                {error} — skontrolujte WooCommerce env a /integrations.
               </p>
             </CardContent>
           </Card>
@@ -108,7 +108,7 @@ export default function Dashboard() {
               <Card>
                 <CardHeader>
                   <CardTitle>Posledné objednávky</CardTitle>
-                  <CardDescription>Z commerce providera (Shopify / Woo)</CardDescription>
+                  <CardDescription>Z WooCommerce</CardDescription>
                 </CardHeader>
                 <CardContent className="space-y-3">
                   {(kpis?.recentOrders || []).length === 0 ? (

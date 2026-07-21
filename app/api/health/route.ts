@@ -1,8 +1,6 @@
 import { NextResponse } from 'next/server'
 import {
-  getCommerceProvider,
   isMistralConfigured,
-  isShopifyConfigured,
   isWooConfigured,
   isWordPressConfigured,
 } from '@/lib/env'
@@ -10,7 +8,6 @@ import { isCommerceConfigured, testCommerceConnection } from '@/lib/commerce'
 import { wordpressFromEnv } from '@/lib/wordpress-server'
 
 export async function GET() {
-  const provider = getCommerceProvider()
   let commerceOk = false
   try {
     commerceOk = isCommerceConfigured() ? await testCommerceConnection() : false
@@ -30,11 +27,10 @@ export async function GET() {
     ok: true,
     auth: Boolean(process.env.AUTH_SECRET && process.env.ADMIN_EMAILS),
     commerce: {
-      provider,
-      configured: provider === 'shopify' ? isShopifyConfigured() : isWooConfigured(),
+      provider: 'woo',
+      configured: isWooConfigured(),
       reachable: commerceOk,
     },
-    shopify: isShopifyConfigured(),
     woo: isWooConfigured(),
     wp: { configured: isWordPressConfigured(), reachable: wpOk },
     mistral: isMistralConfigured(),
