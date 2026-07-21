@@ -141,6 +141,12 @@ export class WooCommerceConnector {
     return this.makeRequest(`/customers?${query}`)
   }
 
+  /** Total customer count from X-WP-Total (cheap: per_page=1). */
+  async getCustomersTotal(): Promise<number> {
+    const { total } = await this.makeRequestWithMeta('/customers?per_page=1')
+    return total
+  }
+
   async getCustomer(id: number) {
     return this.makeRequest(`/customers/${id}`)
   }

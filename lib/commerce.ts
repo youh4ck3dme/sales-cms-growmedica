@@ -240,17 +240,21 @@ export async function testCommerceConnection(): Promise<boolean> {
 }
 
 export async function getDashboardKpis() {
+  const woo = wooFromEnv()
+  if (!woo) throw new Error('WooCommerce not configured')
+
   const orders = await listOrders({ limit: 100, per_page: 100 })
   const now = new Date()
   const monthStart = new Date(now.getFullYear(), now.getMonth(), 1)
   const monthOrders = orders.filter((o) => new Date(o.date_created) >= monthStart)
   const revenue = monthOrders.reduce((sum, o) => sum + Number.parseFloat(o.total || '0'), 0)
-  const customers = await listCustomers({ limit: 50, per_page: 50 })
+  // Use X-WP-Total — listCustomers({ per_page: 50 }) would silently cap the KPI at 50
+  const customerCount = await woo.getCustomersTotal()
 
   return {
     monthlyRevenue: revenue,
     orderCount: monthOrders.length,
-    customerCount: customers.length,
+    customerCount,
     recentOrders: orders.slice(0, 8),
     currency: orders[0]?.currency || 'EUR',
   }
