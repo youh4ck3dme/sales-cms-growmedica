@@ -1,0 +1,17 @@
+{
+  "connectionFailed": "Connection failed",
+  "connectionSuccess": "Successfully connected",
+  "loadingData": "Loading data...",
+  "configureAPI": "Please configure the API in integration settings",
+  "noResults": "No results",
+  "tryAgain": "Try again",
+  "ai": {
+    "generating": "Generating...",
+    "generateSuccess": "Content generated successfully",
+    "generateError": "Error generating content",
+    "summarizing": "Summarizing...",
+    "summarizeSuccess": "Summarization successful",
+    "emailSuggestion": "Email suggestion",
+    "generateEmail": "Generate email suggestion"
+  }
+}

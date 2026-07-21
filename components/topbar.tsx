@@ -13,18 +13,23 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu"
 import { Badge } from "@/components/ui/badge"
+import { LanguageSwitcher } from "@/components/language-switcher"
+import { useTranslation } from "@/lib/use-translation"
 
 export function Topbar() {
+  const { t } = useTranslation('common')
+  
   return (
     <div className="flex items-center justify-between p-6 border-b bg-background">
       <div className="flex items-center gap-4 flex-1 max-w-md">
         <div className="relative flex-1">
           <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 text-muted-foreground h-4 w-4" />
-          <Input placeholder="Search deals, contacts, tasks..." className="pl-10" />
+          <Input placeholder={t('search')} className="pl-10" />
         </div>
       </div>
 
       <div className="flex items-center gap-4">
+        <LanguageSwitcher />
         <DropdownMenu>
           <DropdownMenuTrigger asChild>
             <Button variant="ghost" size="icon" className="relative">

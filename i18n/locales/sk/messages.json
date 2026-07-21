@@ -1,0 +1,17 @@
+{
+  "connectionFailed": "Pripojenie zlyhalo",
+  "connectionSuccess": "Úspešne pripojené",
+  "loadingData": "Načítavanie dát...",
+  "configureAPI": "Prosím nakonfigurujte API v nastaveniach integracií",
+  "noResults": "Žiadne výsledky",
+  "tryAgain": "Skúsiť znova",
+  "ai": {
+    "generating": "Generujem...",
+    "generateSuccess": "Obsah úspešne vygenerovaný",
+    "generateError": "Chyba pri generovaní obsahu",
+    "summarizing": "Sumarizujem...",
+    "summarizeSuccess": "Sumarizácia úspešná",
+    "emailSuggestion": "Návrh e-mailu",
+    "generateEmail": "Generovať návrh e-mailu"
+  }
+}
