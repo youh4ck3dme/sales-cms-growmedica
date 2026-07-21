@@ -1,0 +1,24 @@
+{
+  "required": "Povinné",
+  "optional": "Voliteľné",
+  "email": "E-mail",
+  "password": "Heslo",
+  "name": "Meno",
+  "firstName": "Meno",
+  "lastName": "Priezvisko",
+  "phone": "Telefón",
+  "address": "Adresa",
+  "city": "Mesto",
+  "country": "Krajina",
+  "zipCode": "PSČ",
+  "company": "Spoločnosť",
+  "website": "Webová stránka",
+  "notes": "Poznámky",
+  "submit": "Odoslať",
+  "cancel": "Zrušiť",
+  "validation": {
+    "emailInvalid": "Neplatný e-mail",
+    "passwordShort": "Heslo musí mať aspoň 8 znakov",
+    "fieldRequired": "Toto pole je povinné"
+  }
+}

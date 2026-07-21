@@ -1,0 +1,24 @@
+{
+  "required": "Required",
+  "optional": "Optional",
+  "email": "Email",
+  "password": "Password",
+  "name": "Name",
+  "firstName": "First Name",
+  "lastName": "Last Name",
+  "phone": "Phone",
+  "address": "Address",
+  "city": "City",
+  "country": "Country",
+  "zipCode": "ZIP Code",
+  "company": "Company",
+  "website": "Website",
+  "notes": "Notes",
+  "submit": "Submit",
+  "cancel": "Cancel",
+  "validation": {
+    "emailInvalid": "Invalid email",
+    "passwordShort": "Password must be at least 8 characters",
+    "fieldRequired": "This field is required"
+  }
+}
