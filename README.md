@@ -36,7 +36,7 @@ See [`.env.example`](./.env.example). Never put Woo/WP/Shopify secrets in the br
 
 ## Deploy
 
-See [`docs/DEPLOY.md`](./docs/DEPLOY.md). Target host: `dashboard.growmedica.sk` → set storefront `NEXT_PUBLIC_DASHBOARD_URL`.
+See [`docs/DEPLOY.md`](./docs/DEPLOY.md). Live: https://sales-crm-design-h4ck3d.vercel.app → neskôr `dashboard.growmedica.sk`.
 
 ## Commerce providers
 
