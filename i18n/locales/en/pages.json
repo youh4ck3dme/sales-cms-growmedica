@@ -1,0 +1,72 @@
+{
+  "dashboard": {
+    "title": "Dashboard",
+    "overview": "Overview",
+    "totalRevenue": "Total Revenue",
+    "recentSales": "Recent Sales",
+    "sales": "Sales"
+  },
+  "customers": {
+    "title": "Customers",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "city": "City",
+    "country": "Country",
+    "status": "Status",
+    "joinDate": "Join Date",
+    "totalSpent": "Total Spent",
+    "lastOrder": "Last Order",
+    "noData": "No customers",
+    "addCustomer": "Add Customer"
+  },
+  "orders": {
+    "title": "Orders",
+    "orderId": "Order ID",
+    "customer": "Customer",
+    "date": "Date",
+    "amount": "Amount",
+    "status": "Status",
+    "items": "Items",
+    "noData": "No orders",
+    "addOrder": "Add Order",
+    "pending": "Pending",
+    "completed": "Completed",
+    "cancelled": "Cancelled"
+  },
+  "blog": {
+    "title": "Blog",
+    "posts": "Posts",
+    "title": "Title",
+    "author": "Author",
+    "date": "Date",
+    "content": "Content",
+    "status": "Status",
+    "published": "Published",
+    "draft": "Draft",
+    "noData": "No posts",
+    "addPost": "Add Post",
+    "generateWithAI": "Generate with AI"
+  },
+  "integrations": {
+    "title": "Integrations",
+    "wordpress": "WordPress",
+    "woocommerce": "WooCommerce",
+    "mistral": "Mistral AI",
+    "status": "Status",
+    "connected": "Connected",
+    "disconnected": "Disconnected",
+    "configure": "Configure",
+    "apiKey": "API Key",
+    "apiUrl": "API URL",
+    "testConnection": "Test Connection"
+  },
+  "settings": {
+    "title": "Settings",
+    "general": "General",
+    "integrations": "Integrations",
+    "security": "Security",
+    "language": "Language",
+    "theme": "Theme"
+  }
+}

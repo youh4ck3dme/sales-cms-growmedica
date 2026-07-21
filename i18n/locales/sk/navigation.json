@@ -1,0 +1,11 @@
+{
+  "dashboard": "Prístrojový panel",
+  "customers": "Zákazníci",
+  "orders": "Objednávky",
+  "blog": "Blog",
+  "integrations": "Integrácie",
+  "settings": "Nastavenia",
+  "profile": "Profil",
+  "logout": "Odhlásiť sa",
+  "login": "Prihlásiť sa"
+}

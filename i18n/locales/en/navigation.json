@@ -1,0 +1,11 @@
+{
+  "dashboard": "Dashboard",
+  "customers": "Customers",
+  "orders": "Orders",
+  "blog": "Blog",
+  "integrations": "Integrations",
+  "settings": "Settings",
+  "profile": "Profile",
+  "logout": "Logout",
+  "login": "Login"
+}

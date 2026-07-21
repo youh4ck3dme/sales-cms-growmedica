@@ -1,0 +1,23 @@
+{
+  "language": "Jazyk",
+  "slovak": "Slovenčina",
+  "english": "Angličtina",
+  "close": "Zatvoriť",
+  "cancel": "Zrušiť",
+  "save": "Uložiť",
+  "delete": "Odstrániť",
+  "edit": "Upraviť",
+  "add": "Pridať",
+  "back": "Späť",
+  "next": "Ďalej",
+  "search": "Hľadať",
+  "loading": "Načítavanie...",
+  "error": "Chyba",
+  "success": "Úspešne",
+  "warning": "Upozornenie",
+  "info": "Informácia",
+  "noData": "Žiadne dáta",
+  "configuration": "Konfigurácia",
+  "settings": "Nastavenia",
+  "help": "Pomocník"
+}

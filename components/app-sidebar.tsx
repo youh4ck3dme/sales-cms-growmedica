@@ -1,6 +1,6 @@
 "use client"
 
-import { BarChart3, Contact, Home, Settings, Zap, CheckSquare, DollarSign } from "lucide-react"
+import { BarChart3, Contact, Home, Settings, Zap, ShoppingCart, BookOpen } from "lucide-react"
 
 import {
   Sidebar,
@@ -16,42 +16,44 @@ import {
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar"
 import Link from "next/link"
 import { usePathname } from "next/navigation"
-
-const menuItems = [
-  {
-    title: "Dashboard",
-    url: "/",
-    icon: Home,
-  },
-  {
-    title: "Deals",
-    url: "/deals",
-    icon: DollarSign,
-  },
-  {
-    title: "Contacts",
-    url: "/contacts",
-    icon: Contact,
-  },
-  {
-    title: "Tasks",
-    url: "/tasks",
-    icon: CheckSquare,
-  },
-  {
-    title: "Integrations",
-    url: "/integrations",
-    icon: Zap,
-  },
-  {
-    title: "Settings",
-    url: "/settings",
-    icon: Settings,
-  },
-]
+import { useTranslation } from "@/lib/use-translation"
 
 export function AppSidebar() {
   const pathname = usePathname()
+  const { t } = useTranslation('navigation')
+
+  const menuItems = [
+    {
+      title: t('dashboard'),
+      url: "/",
+      icon: Home,
+    },
+    {
+      title: t('orders'),
+      url: "/orders",
+      icon: ShoppingCart,
+    },
+    {
+      title: t('customers'),
+      url: "/customers",
+      icon: Contact,
+    },
+    {
+      title: t('blog'),
+      url: "/blog",
+      icon: BookOpen,
+    },
+    {
+      title: t('integrations'),
+      url: "/integrations",
+      icon: Zap,
+    },
+    {
+      title: t('settings'),
+      url: "/settings",
+      icon: Settings,
+    },
+  ]
 
   return (
     <Sidebar className="border-r">

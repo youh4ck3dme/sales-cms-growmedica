@@ -1,0 +1,72 @@
+{
+  "dashboard": {
+    "title": "Prístrojový panel",
+    "overview": "Prehľad",
+    "totalRevenue": "Celkové tržby",
+    "recentSales": "Nedávny predaj",
+    "sales": "Tržby"
+  },
+  "customers": {
+    "title": "Zákazníci",
+    "name": "Meno",
+    "email": "E-mail",
+    "phone": "Telefón",
+    "city": "Mesto",
+    "country": "Krajina",
+    "status": "Stav",
+    "joinDate": "Dátum pripojenia",
+    "totalSpent": "Celkovo minuto",
+    "lastOrder": "Posledná objednávka",
+    "noData": "Žiadni zákazníci",
+    "addCustomer": "Pridať zákazníka"
+  },
+  "orders": {
+    "title": "Objednávky",
+    "orderId": "ID objednávky",
+    "customer": "Zákazník",
+    "date": "Dátum",
+    "amount": "Suma",
+    "status": "Stav",
+    "items": "Položky",
+    "noData": "Žiadne objednávky",
+    "addOrder": "Pridať objednávku",
+    "pending": "Čaká",
+    "completed": "Dokončené",
+    "cancelled": "Zrušené"
+  },
+  "blog": {
+    "title": "Blog",
+    "posts": "Články",
+    "title": "Názov",
+    "author": "Autor",
+    "date": "Dátum",
+    "content": "Obsah",
+    "status": "Stav",
+    "published": "Publikované",
+    "draft": "Koncept",
+    "noData": "Žiadne články",
+    "addPost": "Pridať článok",
+    "generateWithAI": "Generovať s AI"
+  },
+  "integrations": {
+    "title": "Integrácie",
+    "wordpress": "WordPress",
+    "woocommerce": "WooCommerce",
+    "mistral": "Mistral AI",
+    "status": "Stav",
+    "connected": "Pripojené",
+    "disconnected": "Odpojené",
+    "configure": "Konfigurovať",
+    "apiKey": "API kľúč",
+    "apiUrl": "API URL",
+    "testConnection": "Testovať pripojenie"
+  },
+  "settings": {
+    "title": "Nastavenia",
+    "general": "Všeobecné",
+    "integrations": "Integrácie",
+    "security": "Bezpečnosť",
+    "language": "Jazyk",
+    "theme": "Téma"
+  }
+}
