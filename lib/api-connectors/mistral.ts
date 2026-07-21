@@ -1,14 +1,26 @@
 /**
  * Mistral AI Connector
- * Handles AI-powered content generation and analysis
+ * Handles AI-powered content generation and analysis with rate limiting and error handling
  */
 
 interface MistralConfig {
   apiKey: string
 }
 
+interface RequestPayload {
+  model: string
+  messages: Array<{ role: string; content: string }>
+  temperature?: number
+  max_tokens?: number
+}
+
 export class MistralConnector {
   private config: MistralConfig | null = null
+  private requestQueue: Array<{ payload: RequestPayload; resolve: Function; reject: Function }> = []
+  private isProcessing = false
+  private readonly requestsPerMinute = 10
+  private lastRequestTime = 0
+  private readonly minTimeBetweenRequests = 6000 // 60000 / 10 requests
 
   constructor(config?: MistralConfig) {
     if (config) {
@@ -28,24 +40,88 @@ export class MistralConnector {
     return !!this.config?.apiKey
   }
 
-  private async makeRequest(payload: Record<string, any>) {
+  private async processQueue(): Promise<void> {
+    if (this.isProcessing || this.requestQueue.length === 0) return
+
+    this.isProcessing = true
+    try {
+      while (this.requestQueue.length > 0) {
+        const { payload, resolve, reject } = this.requestQueue.shift()!
+
+        // Rate limiting
+        const timeSinceLastRequest = Date.now() - this.lastRequestTime
+        if (timeSinceLastRequest < this.minTimeBetweenRequests) {
+          await new Promise(r => setTimeout(r, this.minTimeBetweenRequests - timeSinceLastRequest))
+        }
+
+        try {
+          const result = await this.executeRequest(payload)
+          this.lastRequestTime = Date.now()
+          resolve(result)
+        } catch (error) {
+          reject(error)
+        }
+      }
+    } finally {
+      this.isProcessing = false
+    }
+  }
+
+  private async executeRequest(payload: RequestPayload, retries = 3): Promise<any> {
     if (!this.config) throw new Error('Mistral not configured')
 
-    const response = await fetch('https://api.mistral.ai/v1/chat/completions', {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        Authorization: `Bearer ${this.config.apiKey}`,
-      },
-      body: JSON.stringify(payload),
-    })
+    for (let attempt = 0; attempt <= retries; attempt++) {
+      try {
+        const controller = new AbortController()
+        const timeoutId = setTimeout(() => controller.abort(), 30000)
 
-    if (!response.ok) {
-      const error = await response.json()
-      throw new Error(`Mistral API error: ${error.message || response.statusText}`)
+        const response = await fetch('https://api.mistral.ai/v1/chat/completions', {
+          method: 'POST',
+          signal: controller.signal,
+          headers: {
+            'Content-Type': 'application/json',
+            Authorization: `Bearer ${this.config.apiKey}`,
+          },
+          body: JSON.stringify(payload),
+        })
+
+        clearTimeout(timeoutId)
+
+        if (!response.ok) {
+          const error = await response.json().catch(() => ({ message: response.statusText }))
+          
+          // Handle rate limiting
+          if (response.status === 429) {
+            const retryAfter = response.headers.get('retry-after') || '5'
+            const waitTime = Math.min(parseInt(retryAfter) * 1000, 30000)
+            if (attempt < retries) {
+              await new Promise(r => setTimeout(r, waitTime))
+              continue
+            }
+          }
+
+          throw new Error(`Mistral API error [${response.status}]: ${error.message || response.statusText}`)
+        }
+
+        return await response.json()
+      } catch (error: any) {
+        if (attempt === retries) {
+          throw new Error(`Mistral request failed after ${retries + 1} attempts: ${error.message}`)
+        }
+        await new Promise(r => setTimeout(r, 1000 * Math.pow(2, attempt)))
+      }
     }
+  }
 
-    return response.json()
+  private async queueRequest(payload: RequestPayload): Promise<any> {
+    return new Promise((resolve, reject) => {
+      this.requestQueue.push({ payload, resolve, reject })
+      this.processQueue().catch(reject)
+    })
+  }
+
+  private async makeRequest(payload: RequestPayload): Promise<any> {
+    return this.queueRequest(payload)
   }
 
   // Generate blog post content

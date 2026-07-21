@@ -1,0 +1,2573 @@
+<testsuites id="" name="" tests="111" failures="0" skipped="0" errors="111" time="67.01084200000001">
+<testsuite name="01-ui-smoke.spec.ts" timestamp="2026-07-21T11:13:44.215Z" hostname="chromium" tests="14" failures="0" skipped="0" time="0.021" errors="14">
+<testcase name="UI Smoke Tests › should load homepage" classname="01-ui-smoke.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/01-ui-smoke-UI-Smoke-Tests-should-load-homepage-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell" type="Error">
+<![CDATA[  [chromium] › 01-ui-smoke.spec.ts:9:7 › UI Smoke Tests › should load homepage ─────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/01-ui-smoke-UI-Smoke-Tests-should-load-homepage-chromium/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="UI Smoke Tests › should have working navigation sidebar" classname="01-ui-smoke.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/01-ui-smoke-UI-Smoke-Tests-1bbec--working-navigation-sidebar-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell" type="Error">
+<![CDATA[  [chromium] › 01-ui-smoke.spec.ts:17:7 › UI Smoke Tests › should have working navigation sidebar ──
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/01-ui-smoke-UI-Smoke-Tests-1bbec--working-navigation-sidebar-chromium/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="UI Smoke Tests › should load dashboard page" classname="01-ui-smoke.spec.ts" time="0.001">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/01-ui-smoke-UI-Smoke-Tests-should-load-dashboard-page-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell" type="Error">
+<![CDATA[  [chromium] › 01-ui-smoke.spec.ts:29:7 › UI Smoke Tests › should load dashboard page ──────────────
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/01-ui-smoke-UI-Smoke-Tests-should-load-dashboard-page-chromium/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="UI Smoke Tests › should switch language to Slovak" classname="01-ui-smoke.spec.ts" time="0.001">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/01-ui-smoke-UI-Smoke-Tests-should-switch-language-to-Slovak-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell" type="Error">
+<![CDATA[  [chromium] › 01-ui-smoke.spec.ts:38:7 › UI Smoke Tests › should switch language to Slovak ────────
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/01-ui-smoke-UI-Smoke-Tests-should-switch-language-to-Slovak-chromium/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="UI Smoke Tests › should switch language to English" classname="01-ui-smoke.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/01-ui-smoke-UI-Smoke-Tests-should-switch-language-to-English-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell" type="Error">
+<![CDATA[  [chromium] › 01-ui-smoke.spec.ts:47:7 › UI Smoke Tests › should switch language to English ───────
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/01-ui-smoke-UI-Smoke-Tests-should-switch-language-to-English-chromium/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="UI Smoke Tests › should persist language preference" classname="01-ui-smoke.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/01-ui-smoke-UI-Smoke-Tests-bd21a-persist-language-preference-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell" type="Error">
+<![CDATA[  [chromium] › 01-ui-smoke.spec.ts:58:7 › UI Smoke Tests › should persist language preference ──────
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/01-ui-smoke-UI-Smoke-Tests-bd21a-persist-language-preference-chromium/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="UI Smoke Tests › should load Customers page" classname="01-ui-smoke.spec.ts" time="0.001">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/01-ui-smoke-UI-Smoke-Tests-should-load-Customers-page-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell" type="Error">
+<![CDATA[  [chromium] › 01-ui-smoke.spec.ts:73:7 › UI Smoke Tests › should load Customers page ──────────────
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/01-ui-smoke-UI-Smoke-Tests-should-load-Customers-page-chromium/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="UI Smoke Tests › should load Orders page" classname="01-ui-smoke.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/01-ui-smoke-UI-Smoke-Tests-should-load-Orders-page-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell" type="Error">
+<![CDATA[  [chromium] › 01-ui-smoke.spec.ts:83:7 › UI Smoke Tests › should load Orders page ─────────────────
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/01-ui-smoke-UI-Smoke-Tests-should-load-Orders-page-chromium/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="UI Smoke Tests › should load Blog page" classname="01-ui-smoke.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/01-ui-smoke-UI-Smoke-Tests-should-load-Blog-page-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell" type="Error">
+<![CDATA[  [chromium] › 01-ui-smoke.spec.ts:93:7 › UI Smoke Tests › should load Blog page ───────────────────
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/01-ui-smoke-UI-Smoke-Tests-should-load-Blog-page-chromium/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="UI Smoke Tests › should load Integrations page" classname="01-ui-smoke.spec.ts" time="0.001">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/01-ui-smoke-UI-Smoke-Tests-should-load-Integrations-page-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell" type="Error">
+<![CDATA[  [chromium] › 01-ui-smoke.spec.ts:103:7 › UI Smoke Tests › should load Integrations page ──────────
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/01-ui-smoke-UI-Smoke-Tests-should-load-Integrations-page-chromium/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="UI Smoke Tests › should load Settings page" classname="01-ui-smoke.spec.ts" time="0.001">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/01-ui-smoke-UI-Smoke-Tests-should-load-Settings-page-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell" type="Error">
+<![CDATA[  [chromium] › 01-ui-smoke.spec.ts:113:7 › UI Smoke Tests › should load Settings page ──────────────
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/01-ui-smoke-UI-Smoke-Tests-should-load-Settings-page-chromium/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="UI Smoke Tests › should have responsive layout on mobile" classname="01-ui-smoke.spec.ts" time="0.001">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/01-ui-smoke-UI-Smoke-Tests-f8675-responsive-layout-on-mobile-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell" type="Error">
+<![CDATA[  [chromium] › 01-ui-smoke.spec.ts:123:7 › UI Smoke Tests › should have responsive layout on mobile 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/01-ui-smoke-UI-Smoke-Tests-f8675-responsive-layout-on-mobile-chromium/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="UI Smoke Tests › should handle navigation between pages" classname="01-ui-smoke.spec.ts" time="0.001">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/01-ui-smoke-UI-Smoke-Tests-f9254-le-navigation-between-pages-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell" type="Error">
+<![CDATA[  [chromium] › 01-ui-smoke.spec.ts:131:7 › UI Smoke Tests › should handle navigation between pages ─
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/01-ui-smoke-UI-Smoke-Tests-f9254-le-navigation-between-pages-chromium/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="UI Smoke Tests › should handle 404 gracefully" classname="01-ui-smoke.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/01-ui-smoke-UI-Smoke-Tests-should-handle-404-gracefully-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell" type="Error">
+<![CDATA[  [chromium] › 01-ui-smoke.spec.ts:150:7 › UI Smoke Tests › should handle 404 gracefully ───────────
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/01-ui-smoke-UI-Smoke-Tests-should-handle-404-gracefully-chromium/error-context.md
+]]>
+</error>
+</testcase>
+</testsuite>
+<testsuite name="02-integrations.spec.ts" timestamp="2026-07-21T11:13:44.215Z" hostname="chromium" tests="11" failures="0" skipped="0" time="0.019" errors="11">
+<testcase name="Integration Configuration › should display integration cards on integrations page" classname="02-integrations.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/02-integrations-Integratio-eb0e8--cards-on-integrations-page-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell" type="Error">
+<![CDATA[  [chromium] › 02-integrations.spec.ts:5:7 › Integration Configuration › should display integration cards on integrations page 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/02-integrations-Integratio-eb0e8--cards-on-integrations-page-chromium/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Integration Configuration › should open WooCommerce configuration modal" classname="02-integrations.spec.ts" time="0.001">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/02-integrations-Integratio-b45d7-ommerce-configuration-modal-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell" type="Error">
+<![CDATA[  [chromium] › 02-integrations.spec.ts:17:7 › Integration Configuration › should open WooCommerce configuration modal 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/02-integrations-Integratio-b45d7-ommerce-configuration-modal-chromium/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Integration Configuration › should validate WooCommerce URL format" classname="02-integrations.spec.ts" time="0.001">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/02-integrations-Integratio-79015-date-WooCommerce-URL-format-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell" type="Error">
+<![CDATA[  [chromium] › 02-integrations.spec.ts:28:7 › Integration Configuration › should validate WooCommerce URL format 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/02-integrations-Integratio-79015-date-WooCommerce-URL-format-chromium/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Integration Configuration › should save WooCommerce configuration to localStorage" classname="02-integrations.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/02-integrations-Integratio-bbaf5-nfiguration-to-localStorage-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell" type="Error">
+<![CDATA[  [chromium] › 02-integrations.spec.ts:43:7 › Integration Configuration › should save WooCommerce configuration to localStorage 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/02-integrations-Integratio-bbaf5-nfiguration-to-localStorage-chromium/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Integration Configuration › should open WordPress configuration modal" classname="02-integrations.spec.ts" time="0.001">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/02-integrations-Integratio-ec092-rdPress-configuration-modal-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell" type="Error">
+<![CDATA[  [chromium] › 02-integrations.spec.ts:76:7 › Integration Configuration › should open WordPress configuration modal 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/02-integrations-Integratio-ec092-rdPress-configuration-modal-chromium/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Integration Configuration › should save WordPress configuration to localStorage" classname="02-integrations.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/02-integrations-Integratio-e956b-nfiguration-to-localStorage-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell" type="Error">
+<![CDATA[  [chromium] › 02-integrations.spec.ts:87:7 › Integration Configuration › should save WordPress configuration to localStorage 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/02-integrations-Integratio-e956b-nfiguration-to-localStorage-chromium/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Integration Configuration › should open Mistral configuration modal" classname="02-integrations.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/02-integrations-Integratio-d0017-Mistral-configuration-modal-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell" type="Error">
+<![CDATA[  [chromium] › 02-integrations.spec.ts:120:7 › Integration Configuration › should open Mistral configuration modal 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/02-integrations-Integratio-d0017-Mistral-configuration-modal-chromium/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Integration Configuration › should save Mistral configuration to localStorage" classname="02-integrations.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/02-integrations-Integratio-a0c43-nfiguration-to-localStorage-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell" type="Error">
+<![CDATA[  [chromium] › 02-integrations.spec.ts:131:7 › Integration Configuration › should save Mistral configuration to localStorage 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/02-integrations-Integratio-a0c43-nfiguration-to-localStorage-chromium/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Integration Configuration › should show connection test results" classname="02-integrations.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/02-integrations-Integratio-69f82-how-connection-test-results-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell" type="Error">
+<![CDATA[  [chromium] › 02-integrations.spec.ts:152:7 › Integration Configuration › should show connection test results 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/02-integrations-Integratio-69f82-how-connection-test-results-chromium/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Integration Configuration › should handle empty configuration gracefully" classname="02-integrations.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/02-integrations-Integratio-cfa57-ty-configuration-gracefully-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell" type="Error">
+<![CDATA[  [chromium] › 02-integrations.spec.ts:178:7 › Integration Configuration › should handle empty configuration gracefully 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/02-integrations-Integratio-cfa57-ty-configuration-gracefully-chromium/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Integration Configuration › should persist integration configurations across page reload" classname="02-integrations.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/02-integrations-Integratio-91ba5-urations-across-page-reload-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell" type="Error">
+<![CDATA[  [chromium] › 02-integrations.spec.ts:188:7 › Integration Configuration › should persist integration configurations across page reload 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/02-integrations-Integratio-91ba5-urations-across-page-reload-chromium/error-context.md
+]]>
+</error>
+</testcase>
+</testsuite>
+<testsuite name="03-ai-features.spec.ts" timestamp="2026-07-21T11:13:44.215Z" hostname="chromium" tests="12" failures="0" skipped="0" time="0.026" errors="12">
+<testcase name="AI Features › should show AI chat interface on dashboard" classname="03-ai-features.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/03-ai-features-AI-Features-c75d8-chat-interface-on-dashboard-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell" type="Error">
+<![CDATA[  [chromium] › 03-ai-features.spec.ts:14:7 › AI Features › should show AI chat interface on dashboard 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/03-ai-features-AI-Features-c75d8-chat-interface-on-dashboard-chromium/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="AI Features › should open AI chat panel" classname="03-ai-features.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/03-ai-features-AI-Features-should-open-AI-chat-panel-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell" type="Error">
+<![CDATA[  [chromium] › 03-ai-features.spec.ts:23:7 › AI Features › should open AI chat panel ───────────────
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/03-ai-features-AI-Features-should-open-AI-chat-panel-chromium/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="AI Features › should display error when Mistral not configured" classname="03-ai-features.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/03-ai-features-AI-Features-ebf52-when-Mistral-not-configured-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell" type="Error">
+<![CDATA[  [chromium] › 03-ai-features.spec.ts:34:7 › AI Features › should display error when Mistral not configured 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/03-ai-features-AI-Features-ebf52-when-Mistral-not-configured-chromium/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="AI Features › should show AI summarizer on orders page" classname="03-ai-features.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/03-ai-features-AI-Features-c1a8f-I-summarizer-on-orders-page-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell" type="Error">
+<![CDATA[  [chromium] › 03-ai-features.spec.ts:53:7 › AI Features › should show AI summarizer on orders page 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/03-ai-features-AI-Features-c1a8f-I-summarizer-on-orders-page-chromium/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="AI Features › should show AI summarizer on customers page" classname="03-ai-features.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/03-ai-features-AI-Features-51e21-ummarizer-on-customers-page-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell" type="Error">
+<![CDATA[  [chromium] › 03-ai-features.spec.ts:62:7 › AI Features › should show AI summarizer on customers page 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/03-ai-features-AI-Features-51e21-ummarizer-on-customers-page-chromium/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="AI Features › should show blog generation form" classname="03-ai-features.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/03-ai-features-AI-Features-should-show-blog-generation-form-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell" type="Error">
+<![CDATA[  [chromium] › 03-ai-features.spec.ts:71:7 › AI Features › should show blog generation form ────────
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/03-ai-features-AI-Features-should-show-blog-generation-form-chromium/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="AI Features › should accept blog topic input" classname="03-ai-features.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/03-ai-features-AI-Features-should-accept-blog-topic-input-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell" type="Error">
+<![CDATA[  [chromium] › 03-ai-features.spec.ts:83:7 › AI Features › should accept blog topic input ──────────
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/03-ai-features-AI-Features-should-accept-blog-topic-input-chromium/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="AI Features › should disable generation button without API key" classname="03-ai-features.spec.ts" time="0.004">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/03-ai-features-AI-Features-219ef-tion-button-without-API-key-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell" type="Error">
+<![CDATA[  [chromium] › 03-ai-features.spec.ts:95:7 › AI Features › should disable generation button without API key 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/03-ai-features-AI-Features-219ef-tion-button-without-API-key-chromium/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="AI Features › should show loading state during AI generation" classname="03-ai-features.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/03-ai-features-AI-Features-09a4c--state-during-AI-generation-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell" type="Error">
+<![CDATA[  [chromium] › 03-ai-features.spec.ts:111:7 › AI Features › should show loading state during AI generation 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/03-ai-features-AI-Features-09a4c--state-during-AI-generation-chromium/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="AI Features › should have language support for AI prompts" classname="03-ai-features.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/03-ai-features-AI-Features-a6278-uage-support-for-AI-prompts-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell" type="Error">
+<![CDATA[  [chromium] › 03-ai-features.spec.ts:136:7 › AI Features › should have language support for AI prompts 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/03-ai-features-AI-Features-a6278-uage-support-for-AI-prompts-chromium/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="AI Features › should handle AI API errors gracefully" classname="03-ai-features.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/03-ai-features-AI-Features-28754-le-AI-API-errors-gracefully-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell" type="Error">
+<![CDATA[  [chromium] › 03-ai-features.spec.ts:154:7 › AI Features › should handle AI API errors gracefully ─
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/03-ai-features-AI-Features-28754-le-AI-API-errors-gracefully-chromium/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="AI Features › should show placeholder content when no data available" classname="03-ai-features.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/03-ai-features-AI-Features-299c9-tent-when-no-data-available-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell" type="Error">
+<![CDATA[  [chromium] › 03-ai-features.spec.ts:175:7 › AI Features › should show placeholder content when no data available 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/03-ai-features-AI-Features-299c9-tent-when-no-data-available-chromium/error-context.md
+]]>
+</error>
+</testcase>
+</testsuite>
+<testsuite name="01-ui-smoke.spec.ts" timestamp="2026-07-21T11:13:44.215Z" hostname="firefox" tests="14" failures="0" skipped="0" time="0.02" errors="14">
+<testcase name="UI Smoke Tests › should load homepage" classname="01-ui-smoke.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/01-ui-smoke-UI-Smoke-Tests-should-load-homepage-firefox/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox" type="Error">
+<![CDATA[  [firefox] › 01-ui-smoke.spec.ts:9:7 › UI Smoke Tests › should load homepage ──────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/01-ui-smoke-UI-Smoke-Tests-should-load-homepage-firefox/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="UI Smoke Tests › should have working navigation sidebar" classname="01-ui-smoke.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/01-ui-smoke-UI-Smoke-Tests-1bbec--working-navigation-sidebar-firefox/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox" type="Error">
+<![CDATA[  [firefox] › 01-ui-smoke.spec.ts:17:7 › UI Smoke Tests › should have working navigation sidebar ───
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/01-ui-smoke-UI-Smoke-Tests-1bbec--working-navigation-sidebar-firefox/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="UI Smoke Tests › should load dashboard page" classname="01-ui-smoke.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/01-ui-smoke-UI-Smoke-Tests-should-load-dashboard-page-firefox/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox" type="Error">
+<![CDATA[  [firefox] › 01-ui-smoke.spec.ts:29:7 › UI Smoke Tests › should load dashboard page ───────────────
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/01-ui-smoke-UI-Smoke-Tests-should-load-dashboard-page-firefox/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="UI Smoke Tests › should switch language to Slovak" classname="01-ui-smoke.spec.ts" time="0.001">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/01-ui-smoke-UI-Smoke-Tests-should-switch-language-to-Slovak-firefox/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox" type="Error">
+<![CDATA[  [firefox] › 01-ui-smoke.spec.ts:38:7 › UI Smoke Tests › should switch language to Slovak ─────────
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/01-ui-smoke-UI-Smoke-Tests-should-switch-language-to-Slovak-firefox/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="UI Smoke Tests › should switch language to English" classname="01-ui-smoke.spec.ts" time="0.001">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/01-ui-smoke-UI-Smoke-Tests-should-switch-language-to-English-firefox/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox" type="Error">
+<![CDATA[  [firefox] › 01-ui-smoke.spec.ts:47:7 › UI Smoke Tests › should switch language to English ────────
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/01-ui-smoke-UI-Smoke-Tests-should-switch-language-to-English-firefox/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="UI Smoke Tests › should persist language preference" classname="01-ui-smoke.spec.ts" time="0.001">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/01-ui-smoke-UI-Smoke-Tests-bd21a-persist-language-preference-firefox/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox" type="Error">
+<![CDATA[  [firefox] › 01-ui-smoke.spec.ts:58:7 › UI Smoke Tests › should persist language preference ───────
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/01-ui-smoke-UI-Smoke-Tests-bd21a-persist-language-preference-firefox/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="UI Smoke Tests › should load Customers page" classname="01-ui-smoke.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/01-ui-smoke-UI-Smoke-Tests-should-load-Customers-page-firefox/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox" type="Error">
+<![CDATA[  [firefox] › 01-ui-smoke.spec.ts:73:7 › UI Smoke Tests › should load Customers page ───────────────
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/01-ui-smoke-UI-Smoke-Tests-should-load-Customers-page-firefox/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="UI Smoke Tests › should load Orders page" classname="01-ui-smoke.spec.ts" time="0.001">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/01-ui-smoke-UI-Smoke-Tests-should-load-Orders-page-firefox/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox" type="Error">
+<![CDATA[  [firefox] › 01-ui-smoke.spec.ts:83:7 › UI Smoke Tests › should load Orders page ──────────────────
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/01-ui-smoke-UI-Smoke-Tests-should-load-Orders-page-firefox/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="UI Smoke Tests › should load Blog page" classname="01-ui-smoke.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/01-ui-smoke-UI-Smoke-Tests-should-load-Blog-page-firefox/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox" type="Error">
+<![CDATA[  [firefox] › 01-ui-smoke.spec.ts:93:7 › UI Smoke Tests › should load Blog page ────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/01-ui-smoke-UI-Smoke-Tests-should-load-Blog-page-firefox/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="UI Smoke Tests › should load Integrations page" classname="01-ui-smoke.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/01-ui-smoke-UI-Smoke-Tests-should-load-Integrations-page-firefox/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox" type="Error">
+<![CDATA[  [firefox] › 01-ui-smoke.spec.ts:103:7 › UI Smoke Tests › should load Integrations page ───────────
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/01-ui-smoke-UI-Smoke-Tests-should-load-Integrations-page-firefox/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="UI Smoke Tests › should load Settings page" classname="01-ui-smoke.spec.ts" time="0.001">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/01-ui-smoke-UI-Smoke-Tests-should-load-Settings-page-firefox/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox" type="Error">
+<![CDATA[  [firefox] › 01-ui-smoke.spec.ts:113:7 › UI Smoke Tests › should load Settings page ───────────────
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/01-ui-smoke-UI-Smoke-Tests-should-load-Settings-page-firefox/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="UI Smoke Tests › should have responsive layout on mobile" classname="01-ui-smoke.spec.ts" time="0.001">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/01-ui-smoke-UI-Smoke-Tests-f8675-responsive-layout-on-mobile-firefox/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox" type="Error">
+<![CDATA[  [firefox] › 01-ui-smoke.spec.ts:123:7 › UI Smoke Tests › should have responsive layout on mobile ─
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/01-ui-smoke-UI-Smoke-Tests-f8675-responsive-layout-on-mobile-firefox/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="UI Smoke Tests › should handle navigation between pages" classname="01-ui-smoke.spec.ts" time="0.001">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/01-ui-smoke-UI-Smoke-Tests-f9254-le-navigation-between-pages-firefox/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox" type="Error">
+<![CDATA[  [firefox] › 01-ui-smoke.spec.ts:131:7 › UI Smoke Tests › should handle navigation between pages ──
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/01-ui-smoke-UI-Smoke-Tests-f9254-le-navigation-between-pages-firefox/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="UI Smoke Tests › should handle 404 gracefully" classname="01-ui-smoke.spec.ts" time="0.001">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/01-ui-smoke-UI-Smoke-Tests-should-handle-404-gracefully-firefox/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox" type="Error">
+<![CDATA[  [firefox] › 01-ui-smoke.spec.ts:150:7 › UI Smoke Tests › should handle 404 gracefully ────────────
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/01-ui-smoke-UI-Smoke-Tests-should-handle-404-gracefully-firefox/error-context.md
+]]>
+</error>
+</testcase>
+</testsuite>
+<testsuite name="02-integrations.spec.ts" timestamp="2026-07-21T11:13:44.215Z" hostname="firefox" tests="11" failures="0" skipped="0" time="0.019" errors="11">
+<testcase name="Integration Configuration › should display integration cards on integrations page" classname="02-integrations.spec.ts" time="0.001">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/02-integrations-Integratio-eb0e8--cards-on-integrations-page-firefox/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox" type="Error">
+<![CDATA[  [firefox] › 02-integrations.spec.ts:5:7 › Integration Configuration › should display integration cards on integrations page 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/02-integrations-Integratio-eb0e8--cards-on-integrations-page-firefox/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Integration Configuration › should open WooCommerce configuration modal" classname="02-integrations.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/02-integrations-Integratio-b45d7-ommerce-configuration-modal-firefox/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox" type="Error">
+<![CDATA[  [firefox] › 02-integrations.spec.ts:17:7 › Integration Configuration › should open WooCommerce configuration modal 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/02-integrations-Integratio-b45d7-ommerce-configuration-modal-firefox/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Integration Configuration › should validate WooCommerce URL format" classname="02-integrations.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/02-integrations-Integratio-79015-date-WooCommerce-URL-format-firefox/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox" type="Error">
+<![CDATA[  [firefox] › 02-integrations.spec.ts:28:7 › Integration Configuration › should validate WooCommerce URL format 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/02-integrations-Integratio-79015-date-WooCommerce-URL-format-firefox/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Integration Configuration › should save WooCommerce configuration to localStorage" classname="02-integrations.spec.ts" time="0.001">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/02-integrations-Integratio-bbaf5-nfiguration-to-localStorage-firefox/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox" type="Error">
+<![CDATA[  [firefox] › 02-integrations.spec.ts:43:7 › Integration Configuration › should save WooCommerce configuration to localStorage 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/02-integrations-Integratio-bbaf5-nfiguration-to-localStorage-firefox/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Integration Configuration › should open WordPress configuration modal" classname="02-integrations.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/02-integrations-Integratio-ec092-rdPress-configuration-modal-firefox/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox" type="Error">
+<![CDATA[  [firefox] › 02-integrations.spec.ts:76:7 › Integration Configuration › should open WordPress configuration modal 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/02-integrations-Integratio-ec092-rdPress-configuration-modal-firefox/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Integration Configuration › should save WordPress configuration to localStorage" classname="02-integrations.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/02-integrations-Integratio-e956b-nfiguration-to-localStorage-firefox/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox" type="Error">
+<![CDATA[  [firefox] › 02-integrations.spec.ts:87:7 › Integration Configuration › should save WordPress configuration to localStorage 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/02-integrations-Integratio-e956b-nfiguration-to-localStorage-firefox/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Integration Configuration › should open Mistral configuration modal" classname="02-integrations.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/02-integrations-Integratio-d0017-Mistral-configuration-modal-firefox/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox" type="Error">
+<![CDATA[  [firefox] › 02-integrations.spec.ts:120:7 › Integration Configuration › should open Mistral configuration modal 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/02-integrations-Integratio-d0017-Mistral-configuration-modal-firefox/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Integration Configuration › should save Mistral configuration to localStorage" classname="02-integrations.spec.ts" time="0.001">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/02-integrations-Integratio-a0c43-nfiguration-to-localStorage-firefox/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox" type="Error">
+<![CDATA[  [firefox] › 02-integrations.spec.ts:131:7 › Integration Configuration › should save Mistral configuration to localStorage 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/02-integrations-Integratio-a0c43-nfiguration-to-localStorage-firefox/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Integration Configuration › should show connection test results" classname="02-integrations.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/02-integrations-Integratio-69f82-how-connection-test-results-firefox/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox" type="Error">
+<![CDATA[  [firefox] › 02-integrations.spec.ts:152:7 › Integration Configuration › should show connection test results 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/02-integrations-Integratio-69f82-how-connection-test-results-firefox/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Integration Configuration › should handle empty configuration gracefully" classname="02-integrations.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/02-integrations-Integratio-cfa57-ty-configuration-gracefully-firefox/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox" type="Error">
+<![CDATA[  [firefox] › 02-integrations.spec.ts:178:7 › Integration Configuration › should handle empty configuration gracefully 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/02-integrations-Integratio-cfa57-ty-configuration-gracefully-firefox/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Integration Configuration › should persist integration configurations across page reload" classname="02-integrations.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/02-integrations-Integratio-91ba5-urations-across-page-reload-firefox/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox" type="Error">
+<![CDATA[  [firefox] › 02-integrations.spec.ts:188:7 › Integration Configuration › should persist integration configurations across page reload 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/02-integrations-Integratio-91ba5-urations-across-page-reload-firefox/error-context.md
+]]>
+</error>
+</testcase>
+</testsuite>
+<testsuite name="03-ai-features.spec.ts" timestamp="2026-07-21T11:13:44.215Z" hostname="firefox" tests="12" failures="0" skipped="0" time="0.028" errors="12">
+<testcase name="AI Features › should show AI chat interface on dashboard" classname="03-ai-features.spec.ts" time="0.001">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/03-ai-features-AI-Features-c75d8-chat-interface-on-dashboard-firefox/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox" type="Error">
+<![CDATA[  [firefox] › 03-ai-features.spec.ts:14:7 › AI Features › should show AI chat interface on dashboard 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/03-ai-features-AI-Features-c75d8-chat-interface-on-dashboard-firefox/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="AI Features › should open AI chat panel" classname="03-ai-features.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/03-ai-features-AI-Features-should-open-AI-chat-panel-firefox/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox" type="Error">
+<![CDATA[  [firefox] › 03-ai-features.spec.ts:23:7 › AI Features › should open AI chat panel ────────────────
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/03-ai-features-AI-Features-should-open-AI-chat-panel-firefox/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="AI Features › should display error when Mistral not configured" classname="03-ai-features.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/03-ai-features-AI-Features-ebf52-when-Mistral-not-configured-firefox/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox" type="Error">
+<![CDATA[  [firefox] › 03-ai-features.spec.ts:34:7 › AI Features › should display error when Mistral not configured 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/03-ai-features-AI-Features-ebf52-when-Mistral-not-configured-firefox/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="AI Features › should show AI summarizer on orders page" classname="03-ai-features.spec.ts" time="0.007">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/03-ai-features-AI-Features-c1a8f-I-summarizer-on-orders-page-firefox/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox" type="Error">
+<![CDATA[  [firefox] › 03-ai-features.spec.ts:53:7 › AI Features › should show AI summarizer on orders page ─
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/03-ai-features-AI-Features-c1a8f-I-summarizer-on-orders-page-firefox/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="AI Features › should show AI summarizer on customers page" classname="03-ai-features.spec.ts" time="0.005">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/03-ai-features-AI-Features-51e21-ummarizer-on-customers-page-firefox/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox" type="Error">
+<![CDATA[  [firefox] › 03-ai-features.spec.ts:62:7 › AI Features › should show AI summarizer on customers page 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/03-ai-features-AI-Features-51e21-ummarizer-on-customers-page-firefox/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="AI Features › should show blog generation form" classname="03-ai-features.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/03-ai-features-AI-Features-should-show-blog-generation-form-firefox/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox" type="Error">
+<![CDATA[  [firefox] › 03-ai-features.spec.ts:71:7 › AI Features › should show blog generation form ─────────
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/03-ai-features-AI-Features-should-show-blog-generation-form-firefox/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="AI Features › should accept blog topic input" classname="03-ai-features.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/03-ai-features-AI-Features-should-accept-blog-topic-input-firefox/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox" type="Error">
+<![CDATA[  [firefox] › 03-ai-features.spec.ts:83:7 › AI Features › should accept blog topic input ───────────
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/03-ai-features-AI-Features-should-accept-blog-topic-input-firefox/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="AI Features › should disable generation button without API key" classname="03-ai-features.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/03-ai-features-AI-Features-219ef-tion-button-without-API-key-firefox/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox" type="Error">
+<![CDATA[  [firefox] › 03-ai-features.spec.ts:95:7 › AI Features › should disable generation button without API key 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/03-ai-features-AI-Features-219ef-tion-button-without-API-key-firefox/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="AI Features › should show loading state during AI generation" classname="03-ai-features.spec.ts" time="0.001">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/03-ai-features-AI-Features-09a4c--state-during-AI-generation-firefox/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox" type="Error">
+<![CDATA[  [firefox] › 03-ai-features.spec.ts:111:7 › AI Features › should show loading state during AI generation 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/03-ai-features-AI-Features-09a4c--state-during-AI-generation-firefox/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="AI Features › should have language support for AI prompts" classname="03-ai-features.spec.ts" time="0.001">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/03-ai-features-AI-Features-a6278-uage-support-for-AI-prompts-firefox/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox" type="Error">
+<![CDATA[  [firefox] › 03-ai-features.spec.ts:136:7 › AI Features › should have language support for AI prompts 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/03-ai-features-AI-Features-a6278-uage-support-for-AI-prompts-firefox/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="AI Features › should handle AI API errors gracefully" classname="03-ai-features.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/03-ai-features-AI-Features-28754-le-AI-API-errors-gracefully-firefox/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox" type="Error">
+<![CDATA[  [firefox] › 03-ai-features.spec.ts:154:7 › AI Features › should handle AI API errors gracefully ──
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/03-ai-features-AI-Features-28754-le-AI-API-errors-gracefully-firefox/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="AI Features › should show placeholder content when no data available" classname="03-ai-features.spec.ts" time="0.001">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/03-ai-features-AI-Features-299c9-tent-when-no-data-available-firefox/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox" type="Error">
+<![CDATA[  [firefox] › 03-ai-features.spec.ts:175:7 › AI Features › should show placeholder content when no data available 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/firefox-1532/firefox/firefox
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/03-ai-features-AI-Features-299c9-tent-when-no-data-available-firefox/error-context.md
+]]>
+</error>
+</testcase>
+</testsuite>
+<testsuite name="01-ui-smoke.spec.ts" timestamp="2026-07-21T11:13:44.215Z" hostname="webkit" tests="14" failures="0" skipped="0" time="0.042" errors="14">
+<testcase name="UI Smoke Tests › should load homepage" classname="01-ui-smoke.spec.ts" time="0.001">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/01-ui-smoke-UI-Smoke-Tests-should-load-homepage-webkit/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh" type="Error">
+<![CDATA[  [webkit] › 01-ui-smoke.spec.ts:9:7 › UI Smoke Tests › should load homepage ───────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/01-ui-smoke-UI-Smoke-Tests-should-load-homepage-webkit/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="UI Smoke Tests › should have working navigation sidebar" classname="01-ui-smoke.spec.ts" time="0.001">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/01-ui-smoke-UI-Smoke-Tests-1bbec--working-navigation-sidebar-webkit/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh" type="Error">
+<![CDATA[  [webkit] › 01-ui-smoke.spec.ts:17:7 › UI Smoke Tests › should have working navigation sidebar ────
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/01-ui-smoke-UI-Smoke-Tests-1bbec--working-navigation-sidebar-webkit/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="UI Smoke Tests › should load dashboard page" classname="01-ui-smoke.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/01-ui-smoke-UI-Smoke-Tests-should-load-dashboard-page-webkit/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh" type="Error">
+<![CDATA[  [webkit] › 01-ui-smoke.spec.ts:29:7 › UI Smoke Tests › should load dashboard page ────────────────
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/01-ui-smoke-UI-Smoke-Tests-should-load-dashboard-page-webkit/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="UI Smoke Tests › should switch language to Slovak" classname="01-ui-smoke.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/01-ui-smoke-UI-Smoke-Tests-should-switch-language-to-Slovak-webkit/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh" type="Error">
+<![CDATA[  [webkit] › 01-ui-smoke.spec.ts:38:7 › UI Smoke Tests › should switch language to Slovak ──────────
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/01-ui-smoke-UI-Smoke-Tests-should-switch-language-to-Slovak-webkit/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="UI Smoke Tests › should switch language to English" classname="01-ui-smoke.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/01-ui-smoke-UI-Smoke-Tests-should-switch-language-to-English-webkit/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh" type="Error">
+<![CDATA[  [webkit] › 01-ui-smoke.spec.ts:47:7 › UI Smoke Tests › should switch language to English ─────────
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/01-ui-smoke-UI-Smoke-Tests-should-switch-language-to-English-webkit/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="UI Smoke Tests › should persist language preference" classname="01-ui-smoke.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/01-ui-smoke-UI-Smoke-Tests-bd21a-persist-language-preference-webkit/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh" type="Error">
+<![CDATA[  [webkit] › 01-ui-smoke.spec.ts:58:7 › UI Smoke Tests › should persist language preference ────────
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/01-ui-smoke-UI-Smoke-Tests-bd21a-persist-language-preference-webkit/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="UI Smoke Tests › should load Customers page" classname="01-ui-smoke.spec.ts" time="0.011">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/01-ui-smoke-UI-Smoke-Tests-should-load-Customers-page-webkit/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh" type="Error">
+<![CDATA[  [webkit] › 01-ui-smoke.spec.ts:73:7 › UI Smoke Tests › should load Customers page ────────────────
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/01-ui-smoke-UI-Smoke-Tests-should-load-Customers-page-webkit/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="UI Smoke Tests › should load Orders page" classname="01-ui-smoke.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/01-ui-smoke-UI-Smoke-Tests-should-load-Orders-page-webkit/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh" type="Error">
+<![CDATA[  [webkit] › 01-ui-smoke.spec.ts:83:7 › UI Smoke Tests › should load Orders page ───────────────────
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/01-ui-smoke-UI-Smoke-Tests-should-load-Orders-page-webkit/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="UI Smoke Tests › should load Blog page" classname="01-ui-smoke.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/01-ui-smoke-UI-Smoke-Tests-should-load-Blog-page-webkit/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh" type="Error">
+<![CDATA[  [webkit] › 01-ui-smoke.spec.ts:93:7 › UI Smoke Tests › should load Blog page ─────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/01-ui-smoke-UI-Smoke-Tests-should-load-Blog-page-webkit/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="UI Smoke Tests › should load Integrations page" classname="01-ui-smoke.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/01-ui-smoke-UI-Smoke-Tests-should-load-Integrations-page-webkit/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh" type="Error">
+<![CDATA[  [webkit] › 01-ui-smoke.spec.ts:103:7 › UI Smoke Tests › should load Integrations page ────────────
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/01-ui-smoke-UI-Smoke-Tests-should-load-Integrations-page-webkit/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="UI Smoke Tests › should load Settings page" classname="01-ui-smoke.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/01-ui-smoke-UI-Smoke-Tests-should-load-Settings-page-webkit/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh" type="Error">
+<![CDATA[  [webkit] › 01-ui-smoke.spec.ts:113:7 › UI Smoke Tests › should load Settings page ────────────────
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/01-ui-smoke-UI-Smoke-Tests-should-load-Settings-page-webkit/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="UI Smoke Tests › should have responsive layout on mobile" classname="01-ui-smoke.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/01-ui-smoke-UI-Smoke-Tests-f8675-responsive-layout-on-mobile-webkit/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh" type="Error">
+<![CDATA[  [webkit] › 01-ui-smoke.spec.ts:123:7 › UI Smoke Tests › should have responsive layout on mobile ──
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/01-ui-smoke-UI-Smoke-Tests-f8675-responsive-layout-on-mobile-webkit/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="UI Smoke Tests › should handle navigation between pages" classname="01-ui-smoke.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/01-ui-smoke-UI-Smoke-Tests-f9254-le-navigation-between-pages-webkit/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh" type="Error">
+<![CDATA[  [webkit] › 01-ui-smoke.spec.ts:131:7 › UI Smoke Tests › should handle navigation between pages ───
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/01-ui-smoke-UI-Smoke-Tests-f9254-le-navigation-between-pages-webkit/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="UI Smoke Tests › should handle 404 gracefully" classname="01-ui-smoke.spec.ts" time="0.009">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/01-ui-smoke-UI-Smoke-Tests-should-handle-404-gracefully-webkit/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh" type="Error">
+<![CDATA[  [webkit] › 01-ui-smoke.spec.ts:150:7 › UI Smoke Tests › should handle 404 gracefully ─────────────
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/01-ui-smoke-UI-Smoke-Tests-should-handle-404-gracefully-webkit/error-context.md
+]]>
+</error>
+</testcase>
+</testsuite>
+<testsuite name="02-integrations.spec.ts" timestamp="2026-07-21T11:13:44.215Z" hostname="webkit" tests="11" failures="0" skipped="0" time="0.019" errors="11">
+<testcase name="Integration Configuration › should display integration cards on integrations page" classname="02-integrations.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/02-integrations-Integratio-eb0e8--cards-on-integrations-page-webkit/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh" type="Error">
+<![CDATA[  [webkit] › 02-integrations.spec.ts:5:7 › Integration Configuration › should display integration cards on integrations page 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/02-integrations-Integratio-eb0e8--cards-on-integrations-page-webkit/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Integration Configuration › should open WooCommerce configuration modal" classname="02-integrations.spec.ts" time="0.001">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/02-integrations-Integratio-b45d7-ommerce-configuration-modal-webkit/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh" type="Error">
+<![CDATA[  [webkit] › 02-integrations.spec.ts:17:7 › Integration Configuration › should open WooCommerce configuration modal 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/02-integrations-Integratio-b45d7-ommerce-configuration-modal-webkit/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Integration Configuration › should validate WooCommerce URL format" classname="02-integrations.spec.ts" time="0.001">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/02-integrations-Integratio-79015-date-WooCommerce-URL-format-webkit/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh" type="Error">
+<![CDATA[  [webkit] › 02-integrations.spec.ts:28:7 › Integration Configuration › should validate WooCommerce URL format 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/02-integrations-Integratio-79015-date-WooCommerce-URL-format-webkit/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Integration Configuration › should save WooCommerce configuration to localStorage" classname="02-integrations.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/02-integrations-Integratio-bbaf5-nfiguration-to-localStorage-webkit/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh" type="Error">
+<![CDATA[  [webkit] › 02-integrations.spec.ts:43:7 › Integration Configuration › should save WooCommerce configuration to localStorage 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/02-integrations-Integratio-bbaf5-nfiguration-to-localStorage-webkit/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Integration Configuration › should open WordPress configuration modal" classname="02-integrations.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/02-integrations-Integratio-ec092-rdPress-configuration-modal-webkit/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh" type="Error">
+<![CDATA[  [webkit] › 02-integrations.spec.ts:76:7 › Integration Configuration › should open WordPress configuration modal 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/02-integrations-Integratio-ec092-rdPress-configuration-modal-webkit/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Integration Configuration › should save WordPress configuration to localStorage" classname="02-integrations.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/02-integrations-Integratio-e956b-nfiguration-to-localStorage-webkit/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh" type="Error">
+<![CDATA[  [webkit] › 02-integrations.spec.ts:87:7 › Integration Configuration › should save WordPress configuration to localStorage 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/02-integrations-Integratio-e956b-nfiguration-to-localStorage-webkit/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Integration Configuration › should open Mistral configuration modal" classname="02-integrations.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/02-integrations-Integratio-d0017-Mistral-configuration-modal-webkit/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh" type="Error">
+<![CDATA[  [webkit] › 02-integrations.spec.ts:120:7 › Integration Configuration › should open Mistral configuration modal 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/02-integrations-Integratio-d0017-Mistral-configuration-modal-webkit/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Integration Configuration › should save Mistral configuration to localStorage" classname="02-integrations.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/02-integrations-Integratio-a0c43-nfiguration-to-localStorage-webkit/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh" type="Error">
+<![CDATA[  [webkit] › 02-integrations.spec.ts:131:7 › Integration Configuration › should save Mistral configuration to localStorage 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/02-integrations-Integratio-a0c43-nfiguration-to-localStorage-webkit/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Integration Configuration › should show connection test results" classname="02-integrations.spec.ts" time="0.001">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/02-integrations-Integratio-69f82-how-connection-test-results-webkit/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh" type="Error">
+<![CDATA[  [webkit] › 02-integrations.spec.ts:152:7 › Integration Configuration › should show connection test results 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/02-integrations-Integratio-69f82-how-connection-test-results-webkit/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Integration Configuration › should handle empty configuration gracefully" classname="02-integrations.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/02-integrations-Integratio-cfa57-ty-configuration-gracefully-webkit/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh" type="Error">
+<![CDATA[  [webkit] › 02-integrations.spec.ts:178:7 › Integration Configuration › should handle empty configuration gracefully 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/02-integrations-Integratio-cfa57-ty-configuration-gracefully-webkit/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Integration Configuration › should persist integration configurations across page reload" classname="02-integrations.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/02-integrations-Integratio-91ba5-urations-across-page-reload-webkit/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh" type="Error">
+<![CDATA[  [webkit] › 02-integrations.spec.ts:188:7 › Integration Configuration › should persist integration configurations across page reload 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/02-integrations-Integratio-91ba5-urations-across-page-reload-webkit/error-context.md
+]]>
+</error>
+</testcase>
+</testsuite>
+<testsuite name="03-ai-features.spec.ts" timestamp="2026-07-21T11:13:44.215Z" hostname="webkit" tests="12" failures="0" skipped="0" time="0.022" errors="12">
+<testcase name="AI Features › should show AI chat interface on dashboard" classname="03-ai-features.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/03-ai-features-AI-Features-c75d8-chat-interface-on-dashboard-webkit/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh" type="Error">
+<![CDATA[  [webkit] › 03-ai-features.spec.ts:14:7 › AI Features › should show AI chat interface on dashboard 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/03-ai-features-AI-Features-c75d8-chat-interface-on-dashboard-webkit/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="AI Features › should open AI chat panel" classname="03-ai-features.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/03-ai-features-AI-Features-should-open-AI-chat-panel-webkit/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh" type="Error">
+<![CDATA[  [webkit] › 03-ai-features.spec.ts:23:7 › AI Features › should open AI chat panel ─────────────────
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/03-ai-features-AI-Features-should-open-AI-chat-panel-webkit/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="AI Features › should display error when Mistral not configured" classname="03-ai-features.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/03-ai-features-AI-Features-ebf52-when-Mistral-not-configured-webkit/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh" type="Error">
+<![CDATA[  [webkit] › 03-ai-features.spec.ts:34:7 › AI Features › should display error when Mistral not configured 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/03-ai-features-AI-Features-ebf52-when-Mistral-not-configured-webkit/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="AI Features › should show AI summarizer on orders page" classname="03-ai-features.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/03-ai-features-AI-Features-c1a8f-I-summarizer-on-orders-page-webkit/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh" type="Error">
+<![CDATA[  [webkit] › 03-ai-features.spec.ts:53:7 › AI Features › should show AI summarizer on orders page ──
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/03-ai-features-AI-Features-c1a8f-I-summarizer-on-orders-page-webkit/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="AI Features › should show AI summarizer on customers page" classname="03-ai-features.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/03-ai-features-AI-Features-51e21-ummarizer-on-customers-page-webkit/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh" type="Error">
+<![CDATA[  [webkit] › 03-ai-features.spec.ts:62:7 › AI Features › should show AI summarizer on customers page 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/03-ai-features-AI-Features-51e21-ummarizer-on-customers-page-webkit/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="AI Features › should show blog generation form" classname="03-ai-features.spec.ts" time="0.001">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/03-ai-features-AI-Features-should-show-blog-generation-form-webkit/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh" type="Error">
+<![CDATA[  [webkit] › 03-ai-features.spec.ts:71:7 › AI Features › should show blog generation form ──────────
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/03-ai-features-AI-Features-should-show-blog-generation-form-webkit/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="AI Features › should accept blog topic input" classname="03-ai-features.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/03-ai-features-AI-Features-should-accept-blog-topic-input-webkit/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh" type="Error">
+<![CDATA[  [webkit] › 03-ai-features.spec.ts:83:7 › AI Features › should accept blog topic input ────────────
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/03-ai-features-AI-Features-should-accept-blog-topic-input-webkit/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="AI Features › should disable generation button without API key" classname="03-ai-features.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/03-ai-features-AI-Features-219ef-tion-button-without-API-key-webkit/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh" type="Error">
+<![CDATA[  [webkit] › 03-ai-features.spec.ts:95:7 › AI Features › should disable generation button without API key 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/03-ai-features-AI-Features-219ef-tion-button-without-API-key-webkit/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="AI Features › should show loading state during AI generation" classname="03-ai-features.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/03-ai-features-AI-Features-09a4c--state-during-AI-generation-webkit/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh" type="Error">
+<![CDATA[  [webkit] › 03-ai-features.spec.ts:111:7 › AI Features › should show loading state during AI generation 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/03-ai-features-AI-Features-09a4c--state-during-AI-generation-webkit/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="AI Features › should have language support for AI prompts" classname="03-ai-features.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/03-ai-features-AI-Features-a6278-uage-support-for-AI-prompts-webkit/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh" type="Error">
+<![CDATA[  [webkit] › 03-ai-features.spec.ts:136:7 › AI Features › should have language support for AI prompts 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/03-ai-features-AI-Features-a6278-uage-support-for-AI-prompts-webkit/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="AI Features › should handle AI API errors gracefully" classname="03-ai-features.spec.ts" time="0.001">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/03-ai-features-AI-Features-28754-le-AI-API-errors-gracefully-webkit/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh" type="Error">
+<![CDATA[  [webkit] › 03-ai-features.spec.ts:154:7 › AI Features › should handle AI API errors gracefully ───
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/03-ai-features-AI-Features-28754-le-AI-API-errors-gracefully-webkit/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="AI Features › should show placeholder content when no data available" classname="03-ai-features.spec.ts" time="0.002">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/03-ai-features-AI-Features-299c9-tent-when-no-data-available-webkit/error-context.md]]
+]]>
+</system-out>
+<error message="browserType.launch: Executable doesn&apos;t exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh" type="Error">
+<![CDATA[  [webkit] › 03-ai-features.spec.ts:175:7 › AI Features › should show placeholder content when no data available 
+
+    Error: browserType.launch: Executable doesn't exist at /home/vercel-sandbox/.cache/ms-playwright/webkit-2311/pw_run.sh
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     pnpm exec playwright install                           ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: ../../test-results/03-ai-features-AI-Features-299c9-tent-when-no-data-available-webkit/error-context.md
+]]>
+</error>
+</testcase>
+</testsuite>
+</testsuites>

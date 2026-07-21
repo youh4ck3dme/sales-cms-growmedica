@@ -1,6 +1,6 @@
 /**
  * WooCommerce REST API Connector
- * Handles customers, orders, and products
+ * Handles customers, orders, and products with retry logic and error handling
  */
 
 interface WooCommerceConfig {
@@ -9,8 +9,17 @@ interface WooCommerceConfig {
   consumerSecret: string
 }
 
+interface RequestOptions extends RequestInit {
+  retries?: number
+  timeout?: number
+}
+
 export class WooCommerceConnector {
   private config: WooCommerceConfig | null = null
+  private cache = new Map<string, { data: any; timestamp: number }>()
+  private cacheTimeout = 5 * 60 * 1000 // 5 minutes
+  private readonly maxRetries = 3
+  private readonly retryDelay = 1000
 
   constructor(config?: WooCommerceConfig) {
     if (config) {
@@ -20,6 +29,7 @@ export class WooCommerceConnector {
 
   setConfig(config: WooCommerceConfig) {
     this.config = config
+    this.clearCache()
   }
 
   getConfig() {
@@ -36,25 +46,80 @@ export class WooCommerceConnector {
     return 'Basic ' + Buffer.from(credentials).toString('base64')
   }
 
-  private async makeRequest(endpoint: string, options: RequestInit = {}) {
+  private getCacheKey(endpoint: string, options?: RequestInit): string {
+    return `${endpoint}:${JSON.stringify(options || {})}`
+  }
+
+  private getFromCache(cacheKey: string): any | null {
+    const cached = this.cache.get(cacheKey)
+    if (cached && Date.now() - cached.timestamp < this.cacheTimeout) {
+      return cached.data
+    }
+    this.cache.delete(cacheKey)
+    return null
+  }
+
+  private setInCache(cacheKey: string, data: any): void {
+    this.cache.set(cacheKey, { data, timestamp: Date.now() })
+  }
+
+  clearCache(): void {
+    this.cache.clear()
+  }
+
+  private async makeRequest(endpoint: string, options: RequestOptions = {}): Promise<any> {
     if (!this.config) throw new Error('WooCommerce not configured')
+
+    const { retries = this.maxRetries, timeout = 10000, ...fetchOptions } = options
+    const cacheKey = this.getCacheKey(endpoint, fetchOptions)
+
+    // Check cache for GET requests
+    if (fetchOptions.method === 'GET' || !fetchOptions.method) {
+      const cached = this.getFromCache(cacheKey)
+      if (cached) return cached
+    }
 
     const url = `${this.config.storeUrl}/wp-json/wc/v3${endpoint}`
 
-    const response = await fetch(url, {
-      ...options,
-      headers: {
-        'Content-Type': 'application/json',
-        Authorization: this.getAuthHeader(),
-        ...options.headers,
-      },
-    })
+    for (let attempt = 0; attempt <= retries; attempt++) {
+      try {
+        const controller = new AbortController()
+        const timeoutId = setTimeout(() => controller.abort(), timeout)
 
-    if (!response.ok) {
-      throw new Error(`WooCommerce API error: ${response.statusText}`)
+        const response = await fetch(url, {
+          ...fetchOptions,
+          signal: controller.signal,
+          headers: {
+            'Content-Type': 'application/json',
+            Authorization: this.getAuthHeader(),
+            ...fetchOptions.headers,
+          },
+        })
+
+        clearTimeout(timeoutId)
+
+        if (!response.ok) {
+          const error = await response.text().catch(() => response.statusText)
+          throw new Error(`WooCommerce API error [${response.status}]: ${error}`)
+        }
+
+        const data = await response.json()
+
+        // Cache successful GET responses
+        if (fetchOptions.method === 'GET' || !fetchOptions.method) {
+          this.setInCache(cacheKey, data)
+        }
+
+        return data
+      } catch (error: any) {
+        if (attempt === retries) {
+          throw new Error(`WooCommerce request failed after ${retries + 1} attempts: ${error.message}`)
+        }
+
+        // Exponential backoff
+        await new Promise(resolve => setTimeout(resolve, this.retryDelay * Math.pow(2, attempt)))
+      }
     }
-
-    return response.json()
   }
 
   // Customers API
