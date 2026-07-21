@@ -5,8 +5,8 @@
 
 interface WordPressConfig {
   siteUrl: string
-  username: string
-  password: string
+  username?: string
+  password?: string
 }
 
 interface RequestOptions extends RequestInit {
@@ -37,11 +37,15 @@ export class WordPressConnector {
   }
 
   isConfigured(): boolean {
-    return !!this.config?.siteUrl && !!this.config?.username && !!this.config?.password
+    return !!this.config?.siteUrl
   }
 
-  private getAuthHeader(): string {
-    if (!this.config) throw new Error('WordPress not configured')
+  canWrite(): boolean {
+    return Boolean(this.config?.siteUrl && this.config?.username && this.config?.password)
+  }
+
+  private getAuthHeader(): string | null {
+    if (!this.config?.username || !this.config?.password) return null
     const credentials = `${this.config.username}:${this.config.password}`
     return 'Basic ' + Buffer.from(credentials).toString('base64')
   }
@@ -86,12 +90,13 @@ export class WordPressConnector {
         const controller = new AbortController()
         const timeoutId = setTimeout(() => controller.abort(), timeout)
 
+        const auth = this.getAuthHeader()
         const response = await fetch(url, {
           ...fetchOptions,
           signal: controller.signal,
           headers: {
             'Content-Type': 'application/json',
-            Authorization: this.getAuthHeader(),
+            ...(auth ? { Authorization: auth } : {}),
             ...fetchOptions.headers,
           },
         })
@@ -124,7 +129,17 @@ export class WordPressConnector {
 
   // Posts API
   async getPosts(params?: Record<string, any>) {
-    const query = new URLSearchParams(params || {}).toString()
+    const queryParams: Record<string, any> = { ...(params || {}) }
+    // status=any requires auth; fall back to published when read-only
+    if (!this.canWrite() && (!queryParams.status || queryParams.status === 'any')) {
+      queryParams.status = 'publish'
+    }
+    const query = new URLSearchParams(
+      Object.entries(queryParams).reduce<Record<string, string>>((acc, [k, v]) => {
+        if (v != null && v !== '') acc[k] = String(v)
+        return acc
+      }, {}),
+    ).toString()
     return this.makeRequest(`/posts?${query}`)
   }
 
@@ -133,6 +148,11 @@ export class WordPressConnector {
   }
 
   async createPost(data: Record<string, any>) {
+    if (!this.canWrite()) {
+      throw new Error(
+        'WordPress Application Password chýba. Nastav WORDPRESS_APP_USER a WORDPRESS_APP_PASSWORD.',
+      )
+    }
     return this.makeRequest('/posts', {
       method: 'POST',
       body: JSON.stringify(data),
@@ -140,6 +160,11 @@ export class WordPressConnector {
   }
 
   async updatePost(id: number, data: Record<string, any>) {
+    if (!this.canWrite()) {
+      throw new Error(
+        'WordPress Application Password chýba. Nastav WORDPRESS_APP_USER a WORDPRESS_APP_PASSWORD.',
+      )
+    }
     return this.makeRequest(`/posts/${id}`, {
       method: 'PUT',
       body: JSON.stringify(data),
@@ -147,6 +172,11 @@ export class WordPressConnector {
   }
 
   async deletePost(id: number) {
+    if (!this.canWrite()) {
+      throw new Error(
+        'WordPress Application Password chýba. Nastav WORDPRESS_APP_USER a WORDPRESS_APP_PASSWORD.',
+      )
+    }
     return this.makeRequest(`/posts/${id}`, {
       method: 'DELETE',
     })
@@ -164,10 +194,14 @@ export class WordPressConnector {
     return this.makeRequest(`/tags?${query}`)
   }
 
-  // Test connection
+  // Test connection — prefer authenticated /users/me when credentials exist
   async testConnection(): Promise<boolean> {
     try {
-      await this.makeRequest('/posts?per_page=1')
+      if (this.canWrite()) {
+        await this.makeRequest('/users/me')
+      } else {
+        await this.makeRequest('/posts?per_page=1')
+      }
       return true
     } catch {
       return false

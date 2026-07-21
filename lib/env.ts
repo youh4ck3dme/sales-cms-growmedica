@@ -49,12 +49,28 @@ export function isWooConfigured(): boolean {
   )
 }
 
+/** WordPress Application Password (spaces optional — WP accepts both). */
+export function getWordPressAppPassword(): string {
+  return (process.env.WORDPRESS_APP_PASSWORD || '').replace(/\s+/g, '').trim()
+}
+
+export function getWordPressAppUser(): string {
+  return (process.env.WORDPRESS_APP_USER || '').trim()
+}
+
+export function getWordPressBaseUrl(): string {
+  return (process.env.WORDPRESS_BASE_URL || '').trim().replace(/\/$/, '')
+}
+
 export function isWordPressConfigured(): boolean {
   return Boolean(
-    process.env.WORDPRESS_BASE_URL &&
-      process.env.WORDPRESS_APP_USER &&
-      process.env.WORDPRESS_APP_PASSWORD,
+    getWordPressBaseUrl() && getWordPressAppUser() && getWordPressAppPassword(),
   )
+}
+
+/** Site URL only — enough for public published posts (read-only). */
+export function isWordPressBaseConfigured(): boolean {
+  return Boolean(getWordPressBaseUrl())
 }
 
 export function isMistralConfigured(): boolean {

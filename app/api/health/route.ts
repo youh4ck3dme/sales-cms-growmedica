@@ -2,6 +2,7 @@ import { NextResponse } from 'next/server'
 import {
   isMistralConfigured,
   isWooConfigured,
+  isWordPressBaseConfigured,
   isWordPressConfigured,
 } from '@/lib/env'
 import { isCommerceConfigured, testCommerceConnection } from '@/lib/commerce'
@@ -32,7 +33,11 @@ export async function GET() {
       reachable: commerceOk,
     },
     woo: isWooConfigured(),
-    wp: { configured: isWordPressConfigured(), reachable: wpOk },
+    wp: {
+      configured: isWordPressConfigured(),
+      baseConfigured: isWordPressBaseConfigured(),
+      reachable: wpOk,
+    },
     mistral: isMistralConfigured(),
     timestamp: new Date().toISOString(),
   })

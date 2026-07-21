@@ -1,11 +1,25 @@
 import { WordPressConnector } from '@/lib/api-connectors/wordpress'
-import { isWordPressConfigured } from '@/lib/env'
+import {
+  getWordPressAppPassword,
+  getWordPressAppUser,
+  getWordPressBaseUrl,
+  isWordPressBaseConfigured,
+  isWordPressConfigured,
+} from '@/lib/env'
 
+/** Read-only (public) or full write access when app password is set. */
 export function wordpressFromEnv() {
-  if (!isWordPressConfigured()) return null
+  if (!isWordPressBaseConfigured()) return null
   return new WordPressConnector({
-    siteUrl: process.env.WORDPRESS_BASE_URL!,
-    username: process.env.WORDPRESS_APP_USER!,
-    password: process.env.WORDPRESS_APP_PASSWORD!,
+    siteUrl: getWordPressBaseUrl(),
+    // CMS admin login is the email username (info@growmedica.cz), not "www"
+    username: getWordPressAppUser(),
+    // Application passwords are stored with spaces in WP UI; normalize for Basic auth
+    password: getWordPressAppPassword(),
   })
+}
+
+export function wordpressWriteFromEnv() {
+  if (!isWordPressConfigured()) return null
+  return wordpressFromEnv()
 }

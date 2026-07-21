@@ -38,50 +38,68 @@ export function AppSidebar() {
   const initials = email.slice(0, 2).toUpperCase() || 'GM'
 
   return (
-    <Sidebar className="border-r">
+    <Sidebar className="border-r border-white/40 bg-white/35 backdrop-blur-2xl">
       <SidebarHeader className="p-6">
-        <div className="flex items-center gap-2">
-          <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-emerald-700 text-white">
+        <div className="flex items-center gap-3">
+          <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-emerald-700/90 text-white shadow-[0_8px_20px_rgba(6,95,70,0.25)]">
             <BarChart3 className="h-4 w-4" />
           </div>
-          <span className="text-lg font-semibold">GrowMedica</span>
+          <div className="leading-tight">
+            <span className="block text-base font-semibold tracking-tight">GrowMedica</span>
+            <span className="text-[11px] uppercase tracking-[0.14em] text-muted-foreground">
+              Sales CMS
+            </span>
+          </div>
         </div>
       </SidebarHeader>
       <SidebarContent>
         <SidebarGroup>
           <SidebarGroupContent>
-            <SidebarMenu>
-              {menuItems.map((item) => (
-                <SidebarMenuItem key={item.url}>
-                  <SidebarMenuButton asChild isActive={pathname === item.url}>
-                    <Link href={item.url}>
-                      <item.icon className="h-4 w-4" />
-                      <span>{item.title}</span>
-                    </Link>
-                  </SidebarMenuButton>
-                </SidebarMenuItem>
-              ))}
+            <SidebarMenu className="gap-1 px-2">
+              {menuItems.map((item) => {
+                const active = pathname === item.url
+                return (
+                  <SidebarMenuItem key={item.url}>
+                    <SidebarMenuButton
+                      asChild
+                      isActive={active}
+                      className={
+                        active
+                          ? 'bg-white/70 shadow-sm backdrop-blur-md'
+                          : 'hover:bg-white/45'
+                      }
+                    >
+                      <Link href={item.url}>
+                        <item.icon className="h-4 w-4" />
+                        <span>{item.title}</span>
+                      </Link>
+                    </SidebarMenuButton>
+                  </SidebarMenuItem>
+                )
+              })}
             </SidebarMenu>
           </SidebarGroupContent>
         </SidebarGroup>
       </SidebarContent>
-      <SidebarFooter className="p-4 space-y-3">
-        <div className="flex items-center gap-3">
+      <SidebarFooter className="space-y-3 p-4">
+        <div className="glass-chip flex items-center gap-3 rounded-2xl p-3">
           <Avatar className="h-8 w-8">
-            <AvatarFallback>{initials}</AvatarFallback>
+            <AvatarFallback className="bg-emerald-700/15 text-emerald-900">
+              {initials}
+            </AvatarFallback>
           </Avatar>
-          <div className="flex flex-col min-w-0">
-            <span className="text-sm font-medium truncate">{session?.user?.name || 'Admin'}</span>
-            <span className="text-xs text-muted-foreground truncate">{email}</span>
+          <div className="flex min-w-0 flex-col">
+            <span className="truncate text-sm font-medium">{session?.user?.name || 'Admin'}</span>
+            <span className="truncate text-xs text-muted-foreground">{email}</span>
           </div>
         </div>
         <Button
           variant="outline"
           size="sm"
-          className="w-full"
+          className="glass-chip w-full"
           onClick={() => signOut({ callbackUrl: '/login' })}
         >
-          <LogOut className="h-4 w-4 mr-2" />
+          <LogOut className="mr-2 h-4 w-4" />
           {t('logout')}
         </Button>
       </SidebarFooter>

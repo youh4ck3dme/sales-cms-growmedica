@@ -1,7 +1,11 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { requireSession } from '@/lib/auth-guard'
-import { wordpressFromEnv } from '@/lib/wordpress-server'
+import { wordpressFromEnv, wordpressWriteFromEnv } from '@/lib/wordpress-server'
 import { rateLimit } from '@/lib/rate-limit'
+import { isWordPressConfigured } from '@/lib/env'
+
+const WP_WRITE_HINT =
+  'WordPress Application Password chýba. Nastav WORDPRESS_APP_USER a WORDPRESS_APP_PASSWORD na Verceli a redeployni.'
 
 export async function GET() {
   const { session, error } = await requireSession()
@@ -14,15 +18,24 @@ export async function GET() {
 
   const wp = wordpressFromEnv()
   if (!wp) {
-    return NextResponse.json({ error: 'WordPress not configured' }, { status: 503 })
+    return NextResponse.json(
+      { error: 'WORDPRESS_BASE_URL chýba', writeEnabled: false },
+      { status: 503 },
+    )
   }
 
   try {
-    const posts = await wp.getPosts({ per_page: 100, status: 'any' })
-    return NextResponse.json({ posts })
+    const posts = await wp.getPosts({
+      per_page: 100,
+      status: isWordPressConfigured() ? 'any' : 'publish',
+    })
+    return NextResponse.json({
+      posts,
+      writeEnabled: isWordPressConfigured(),
+    })
   } catch (err) {
     return NextResponse.json(
-      { error: err instanceof Error ? err.message : 'WordPress error' },
+      { error: err instanceof Error ? err.message : 'WordPress error', writeEnabled: false },
       { status: 500 },
     )
   }
@@ -32,9 +45,9 @@ export async function POST(request: NextRequest) {
   const { error } = await requireSession()
   if (error) return error
 
-  const wp = wordpressFromEnv()
+  const wp = wordpressWriteFromEnv()
   if (!wp) {
-    return NextResponse.json({ error: 'WordPress not configured' }, { status: 503 })
+    return NextResponse.json({ error: WP_WRITE_HINT }, { status: 503 })
   }
 
   try {
@@ -60,9 +73,9 @@ export async function PUT(request: NextRequest) {
   const { error } = await requireSession()
   if (error) return error
 
-  const wp = wordpressFromEnv()
+  const wp = wordpressWriteFromEnv()
   if (!wp) {
-    return NextResponse.json({ error: 'WordPress not configured' }, { status: 503 })
+    return NextResponse.json({ error: WP_WRITE_HINT }, { status: 503 })
   }
 
   try {
@@ -85,9 +98,9 @@ export async function DELETE(request: NextRequest) {
   const { error } = await requireSession()
   if (error) return error
 
-  const wp = wordpressFromEnv()
+  const wp = wordpressWriteFromEnv()
   if (!wp) {
-    return NextResponse.json({ error: 'WordPress not configured' }, { status: 503 })
+    return NextResponse.json({ error: WP_WRITE_HINT }, { status: 503 })
   }
 
   try {

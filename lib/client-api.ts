@@ -27,14 +27,24 @@ export const clientApi = {
       body: JSON.stringify(body),
     }),
   getCustomers: () => api<{ customers: any[] }>('/api/commerce/customers'),
-  getProducts: () => api<{ products: any[] }>('/api/commerce/products'),
+  getProducts: (params?: Record<string, string>) => {
+    const q = new URLSearchParams(params).toString()
+    return api<{
+      products: any[]
+      page: number
+      perPage: number
+      total: number
+      totalPages: number
+    }>(`/api/commerce/products${q ? `?${q}` : ''}`)
+  },
   updateProduct: (id: string | number, body: { status?: string; price?: string }) =>
     api<{ product: any }>(`/api/commerce/products/${id}`, {
       method: 'PATCH',
       body: JSON.stringify(body),
     }),
   getKpis: () => api<{ kpis: any }>('/api/commerce/kpis'),
-  getPosts: () => api<{ posts: any[] }>('/api/wordpress'),
+  getPosts: () =>
+    api<{ posts: any[]; writeEnabled?: boolean }>('/api/wordpress'),
   createPost: (body: { title: string; content: string; status?: string }) =>
     api<{ post: any }>('/api/wordpress', { method: 'POST', body: JSON.stringify(body) }),
   updatePost: (id: number, body: { title?: string; content?: string; status?: string }) =>
@@ -48,6 +58,13 @@ export const clientApi = {
       body: JSON.stringify({ id }),
     }),
   getHealth: () => api<Record<string, unknown>>('/api/health'),
+  getSettings: () =>
+    api<{
+      me: { email?: string | null; name?: string | null }
+      admins: Array<{ email: string; role: string; isYou: boolean }>
+      auth: { sharedPassword: boolean; note: string }
+      connections: { woo: boolean; wordpressWrite: boolean; mistral: boolean }
+    }>('/api/settings'),
   mistral: (action: string, payload: Record<string, unknown>) =>
     api<{ content: string }>('/api/mistral', {
       method: 'POST',

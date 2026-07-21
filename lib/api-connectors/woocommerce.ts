@@ -67,14 +67,17 @@ export class WooCommerceConnector {
     this.cache.clear()
   }
 
-  private async makeRequest(endpoint: string, options: RequestOptions = {}): Promise<any> {
+  private async makeRequestWithMeta(
+    endpoint: string,
+    options: RequestOptions = {},
+  ): Promise<{ data: any; total: number; totalPages: number }> {
     if (!this.config) throw new Error('WooCommerce not configured')
 
     const { retries = this.maxRetries, timeout = 10000, ...fetchOptions } = options
     const cacheKey = this.getCacheKey(endpoint, fetchOptions)
+    const isGet = fetchOptions.method === 'GET' || !fetchOptions.method
 
-    // Check cache for GET requests
-    if (fetchOptions.method === 'GET' || !fetchOptions.method) {
+    if (isGet) {
       const cached = this.getFromCache(cacheKey)
       if (cached) return cached
     }
@@ -104,22 +107,32 @@ export class WooCommerceConnector {
         }
 
         const data = await response.json()
-
-        // Cache successful GET responses
-        if (fetchOptions.method === 'GET' || !fetchOptions.method) {
-          this.setInCache(cacheKey, data)
+        const result = {
+          data,
+          total: Number(response.headers.get('X-WP-Total') || (Array.isArray(data) ? data.length : 0)),
+          totalPages: Number(response.headers.get('X-WP-TotalPages') || 1),
         }
 
-        return data
+        if (isGet) {
+          this.setInCache(cacheKey, result)
+        }
+
+        return result
       } catch (error: any) {
         if (attempt === retries) {
           throw new Error(`WooCommerce request failed after ${retries + 1} attempts: ${error.message}`)
         }
 
-        // Exponential backoff
-        await new Promise(resolve => setTimeout(resolve, this.retryDelay * Math.pow(2, attempt)))
+        await new Promise((resolve) => setTimeout(resolve, this.retryDelay * Math.pow(2, attempt)))
       }
     }
+
+    throw new Error('WooCommerce request failed')
+  }
+
+  private async makeRequest(endpoint: string, options: RequestOptions = {}): Promise<any> {
+    const { data } = await this.makeRequestWithMeta(endpoint, options)
+    return data
   }
 
   // Customers API
@@ -176,14 +189,30 @@ export class WooCommerceConnector {
     return this.makeRequest(`/products?${query}`)
   }
 
+  async getProductsPage(params?: Record<string, any>) {
+    const query = new URLSearchParams(
+      Object.entries(params || {}).reduce<Record<string, string>>((acc, [k, v]) => {
+        if (v != null && v !== '') acc[k] = String(v)
+        return acc
+      }, {}),
+    ).toString()
+    const { data, total, totalPages } = await this.makeRequestWithMeta(`/products?${query}`)
+    return {
+      items: Array.isArray(data) ? data : [],
+      total,
+      totalPages,
+    }
+  }
+
   async getProduct(id: number) {
     return this.makeRequest(`/products/${id}`)
   }
 
-  // Test connection
+  // Test connection — products endpoint works with read-only REST keys;
+  // /system_status often requires higher privileges and false-negatives health.
   async testConnection(): Promise<boolean> {
     try {
-      await this.makeRequest('/system/status')
+      await this.makeRequest('/products?per_page=1')
       return true
     } catch {
       return false

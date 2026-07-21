@@ -4,58 +4,70 @@
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
+    /* Soft sage / mist — GrowMedica, not purple */
+    --background: 152 28% 96%;
+    --foreground: 160 25% 12%;
     --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
+    --card-foreground: 160 25% 12%;
     --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
-    --primary: 221.2 83.2% 53.3%;
-    --primary-foreground: 210 40% 98%;
-    --secondary: 210 40% 96%;
-    --secondary-foreground: 222.2 84% 4.9%;
-    --muted: 210 40% 96%;
-    --muted-foreground: 215.4 16.3% 46.9%;
-    --accent: 210 40% 96%;
-    --accent-foreground: 222.2 84% 4.9%;
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 221.2 83.2% 53.3%;
-    --radius: 0.75rem;
-    --chart-1: 12 76% 61%;
-    --chart-2: 173 58% 39%;
-    --chart-3: 197 37% 24%;
-    --chart-4: 43 74% 66%;
-    --chart-5: 27 87% 67%;
+    --popover-foreground: 160 25% 12%;
+    --primary: 158 64% 28%;
+    --primary-foreground: 150 40% 98%;
+    --secondary: 150 20% 92%;
+    --secondary-foreground: 160 25% 16%;
+    --muted: 150 16% 92%;
+    --muted-foreground: 160 10% 40%;
+    --accent: 152 30% 90%;
+    --accent-foreground: 160 25% 16%;
+    --destructive: 0 72% 48%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 152 18% 84%;
+    --input: 152 18% 84%;
+    --ring: 158 64% 28%;
+    --radius: 1rem;
+    --chart-1: 158 55% 40%;
+    --chart-2: 175 45% 38%;
+    --chart-3: 140 30% 32%;
+    --chart-4: 45 60% 55%;
+    --chart-5: 200 40% 45%;
+    --sidebar-background: 150 30% 98%;
+    --sidebar-foreground: 160 20% 22%;
+    --sidebar-primary: 158 64% 28%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 152 35% 92%;
+    --sidebar-accent-foreground: 160 25% 16%;
+    --sidebar-border: 152 20% 86%;
+    --sidebar-ring: 158 64% 28%;
   }
 
   .dark {
-    --background: 222.2 84% 4.9%;
-    --foreground: 210 40% 98%;
-    --card: 222.2 84% 4.9%;
-    --card-foreground: 210 40% 98%;
-    --popover: 222.2 84% 4.9%;
-    --popover-foreground: 210 40% 98%;
-    --primary: 217.2 91.2% 59.8%;
-    --primary-foreground: 222.2 84% 4.9%;
-    --secondary: 217.2 32.6% 17.5%;
-    --secondary-foreground: 210 40% 98%;
-    --muted: 217.2 32.6% 17.5%;
-    --muted-foreground: 215 20.2% 65.1%;
-    --accent: 217.2 32.6% 17.5%;
-    --accent-foreground: 210 40% 98%;
-    --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 210 40% 98%;
-    --border: 217.2 32.6% 17.5%;
-    --input: 217.2 32.6% 17.5%;
-    --ring: 224.3 76.3% 94.1%;
-    --chart-1: 220 70% 50%;
-    --chart-2: 160 60% 45%;
-    --chart-3: 30 80% 55%;
-    --chart-4: 280 65% 60%;
-    --chart-5: 340 75% 55%;
+    --background: 160 20% 8%;
+    --foreground: 150 15% 96%;
+    --card: 160 18% 11%;
+    --card-foreground: 150 15% 96%;
+    --popover: 160 18% 11%;
+    --popover-foreground: 150 15% 96%;
+    --primary: 158 55% 48%;
+    --primary-foreground: 160 30% 8%;
+    --secondary: 160 14% 16%;
+    --secondary-foreground: 150 15% 96%;
+    --muted: 160 14% 16%;
+    --muted-foreground: 150 10% 65%;
+    --accent: 160 14% 18%;
+    --accent-foreground: 150 15% 96%;
+    --destructive: 0 62% 40%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 160 12% 18%;
+    --input: 160 12% 18%;
+    --ring: 158 55% 48%;
+    --sidebar-background: 160 18% 9%;
+    --sidebar-foreground: 150 12% 92%;
+    --sidebar-primary: 158 55% 48%;
+    --sidebar-primary-foreground: 160 30% 8%;
+    --sidebar-accent: 160 14% 14%;
+    --sidebar-accent-foreground: 150 12% 92%;
+    --sidebar-border: 160 12% 16%;
+    --sidebar-ring: 158 55% 48%;
   }
 }
 
@@ -64,6 +76,69 @@
     @apply border-border;
   }
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: 'ss01' on, 'cv11' on;
+  }
+}
+
+@layer components {
+  .dash-atmosphere {
+    position: relative;
+    isolation: isolate;
+    background:
+      radial-gradient(ellipse 90% 55% at 8% -5%, rgba(16, 185, 129, 0.16), transparent 55%),
+      radial-gradient(ellipse 70% 45% at 92% 0%, rgba(45, 180, 160, 0.12), transparent 50%),
+      radial-gradient(ellipse 50% 40% at 50% 100%, rgba(110, 160, 140, 0.08), transparent 45%),
+      linear-gradient(165deg, #f3faf6 0%, #eef6f2 42%, #f6f8f7 100%);
+  }
+
+  .dash-atmosphere::before {
+    content: '';
+    pointer-events: none;
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    opacity: 0.35;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    mix-blend-mode: soft-light;
+  }
+
+  .dash-atmosphere > * {
+    position: relative;
+    z-index: 1;
+  }
+
+  .glass-panel {
+    @apply border border-white/55 bg-white/50 shadow-[0_8px_32px_rgba(15,45,35,0.06)] backdrop-blur-xl;
+  }
+
+  .glass-chip {
+    @apply border border-white/60 bg-white/45 backdrop-blur-md;
+  }
+
+  .glass-row {
+    @apply border border-white/50 bg-white/35 shadow-[0_4px_18px_rgba(15,45,35,0.04)] backdrop-blur-md transition duration-300;
+    animation: fade-up 0.45s ease both;
+  }
+
+  .glass-row:hover {
+    @apply -translate-y-0.5 border-emerald-200/50 bg-white/55 shadow-[0_10px_28px_rgba(15,45,35,0.08)];
+  }
+}
+
+@layer utilities {
+  .animate-fade-up {
+    animation: fade-up 0.5s ease both;
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
 }

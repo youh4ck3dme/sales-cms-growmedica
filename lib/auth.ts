@@ -2,6 +2,18 @@ import NextAuth from 'next-auth'
 import Credentials from 'next-auth/providers/credentials'
 import { isAdminEmail } from '@/lib/env'
 
+/**
+ * Cross-site iframe (storefront /dashboard → Sales CMS) needs SameSite=None.
+ * Avoid __Host- cookie prefix (incompatible with SameSite=None).
+ */
+const secureCookie = {
+  httpOnly: true,
+  sameSite: 'none' as const,
+  path: '/',
+  secure: true,
+  partitioned: true,
+}
+
 export const { handlers, auth, signIn, signOut } = NextAuth({
   providers: [
     Credentials({
@@ -38,6 +50,20 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
   session: { strategy: 'jwt' },
   pages: {
     signIn: '/login',
+  },
+  cookies: {
+    sessionToken: {
+      name: '__Secure-authjs.session-token',
+      options: secureCookie,
+    },
+    callbackUrl: {
+      name: '__Secure-authjs.callback-url',
+      options: secureCookie,
+    },
+    csrfToken: {
+      name: '__Secure-authjs.csrf-token',
+      options: secureCookie,
+    },
   },
   callbacks: {
     async jwt({ token, user }) {

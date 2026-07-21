@@ -187,6 +187,42 @@ export async function listProducts(
   return (data || []).map(mapWooProduct)
 }
 
+export async function listProductsPage(params?: {
+  page?: number
+  per_page?: number
+  status?: string
+  search?: string
+}): Promise<{
+  products: CommerceProduct[]
+  page: number
+  perPage: number
+  total: number
+  totalPages: number
+}> {
+  const woo = wooFromEnv()
+  if (!woo) throw new Error('WooCommerce not configured')
+
+  const page = Math.max(1, Number(params?.page || 1))
+  const perPage = Math.min(100, Math.max(1, Number(params?.per_page || 50)))
+  const status = params?.status || 'any'
+  const search = params?.search?.trim() || undefined
+
+  const { items, total, totalPages } = await woo.getProductsPage({
+    page,
+    per_page: perPage,
+    status,
+    ...(search ? { search } : {}),
+  })
+
+  return {
+    products: items.map(mapWooProduct),
+    page,
+    perPage,
+    total,
+    totalPages: Math.max(1, totalPages),
+  }
+}
+
 export async function updateProduct(
   id: string | number,
   payload: { status?: string; price?: string },

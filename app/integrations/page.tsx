@@ -38,7 +38,7 @@ export default function Integrations() {
   return (
     <div className="flex flex-col min-h-screen">
       <Topbar />
-      <div className="flex-1 p-6 space-y-6">
+      <div className="flex-1 p-6 space-y-6 animate-fade-up">
         <div>
           <h1 className="text-3xl font-bold tracking-tight">Integrácie</h1>
           <p className="text-muted-foreground">

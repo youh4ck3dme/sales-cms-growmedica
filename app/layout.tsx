@@ -1,13 +1,16 @@
 import type React from 'react'
 import type { Metadata } from 'next'
-import { Inter } from 'next/font/google'
+import { Plus_Jakarta_Sans } from 'next/font/google'
 import './globals.css'
 import { Toaster } from '@/components/ui/toaster'
 import { LanguageProvider } from '@/lib/language-context'
 import { Providers } from '@/components/providers'
 import { ClientShell } from '@/components/client-shell'
 
-const inter = Inter({ subsets: ['latin'] })
+const jakarta = Plus_Jakarta_Sans({
+  subsets: ['latin', 'latin-ext'],
+  variable: '--font-jakarta',
+})
 
 export const metadata: Metadata = {
   title: 'GrowMedica Admin',
@@ -17,7 +20,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="sk" suppressHydrationWarning>
-      <body className={inter.className}>
+      <body className={`${jakarta.variable} font-sans antialiased`} style={{ fontFamily: 'var(--font-jakarta), ui-sans-serif, system-ui' }}>
         <Providers>
           <LanguageProvider>
             <ClientShell>{children}</ClientShell>
